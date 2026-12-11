@@ -11,7 +11,7 @@ Use this file when designing a study's evaluation (design mode), recommending fi
 
 ## 1. Six dimensions of trustworthy synthetic data
 
-Building on SynTRUST, Osuala et al. define trustworthy synthetic data along six dimensions (Osuala R, et al. Simulating dynamic tumor contrast enhancement in breast MRI using conditional generative adversarial networks. *J Med Imaging* 2025;12(S2):S22014; arXiv:2409.18872):
+Building on SynTRUST, Osuala et al. define trustworthy synthetic data along six dimensions (Osuala R, et al. Simulating dynamic tumor contrast enhancement in breast MRI using conditional generative adversarial networks. *J Med Imaging* 2025;12(S2):S22014; arXiv 2409.18872):
 
 | Dimension | Meaning (condensed) |
 |---|---|
@@ -60,4 +60,4 @@ Thoroughness (Th1, Th3–Th6), reproducibility (R1–R4) and scalability across 
 
 **Strong design (adds the desirable and recommended measures):** 3 or more seeds or 5-fold cross-validation with mean and SD (Th3); closest state-of-the-art baselines under equal conditions (Th4); a stratified, heterogeneous, leakage-free test set (Th5) with significance testing (Th6); ablations of generator components and of synthetic data in the downstream model (Th7); training-size curves (Th8); public evaluation data, code and weights (R2–R4); a quality–utility correlation analysis, eg, FRD or FID vs downstream Dice across checkpoints (U2); a blinded clinician reader study (U3); a diversity and mode-collapse analysis (U4); two or more datasets or modalities (S2) with per-centre results (S3), two or more downstream tasks or models (S4) and simulated shift experiments (S5); a subgroup bias analysis (Te2), hallucination tests (Te3), fairness with vs without synthesis (Te4), and memorisation and membership-inference tests (Te5).
 
-If the FRD plugin is installed, it can compute FRD between real and synthetic sets, rank the radiomic features that differ most, and flag out-of-domain synthetic images. These support Th2, U2, U4 and S3.
+If the user has the FRD plugin, it can compute FRD between real and synthetic sets, rank the radiomic features that differ most, and flag out-of-domain synthetic images. These support Th2, U2, U4 and S3.

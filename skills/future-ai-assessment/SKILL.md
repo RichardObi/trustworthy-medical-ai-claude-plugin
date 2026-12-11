@@ -7,9 +7,9 @@ description: Assess, plan or document healthcare AI with the FUTURE-AI consensus
 
 FUTURE-AI is the international consensus guideline for trustworthy and deployable AI in healthcare: 117 experts from 50 countries, a 24-month modified Delphi process, 30 recommendations under six principles (Fairness, Universality, Traceability, Usability, Robustness, Explainability) plus General. Each recommendation is rated recommended (+) or highly recommended (++), separately for research or proof-of-concept tools and for deployable tools, and placed in a lifecycle phase (design, development, evaluation, deployment).
 
-Primary source: Lekadir K, et al. *BMJ* 2025;388:e081554, doi:10.1136/bmj-2024-081554 (CC BY-NC 4.0). The BMJ guideline is the assessment instrument, and it applies to **all healthcare AI**: imaging, EHR, signals, genomics, mobile health, language models.
+Primary source: Lekadir K, et al. *BMJ* 2025;388:e081554 (CC BY-NC 4.0). The BMJ guideline is the assessment instrument, and it applies to **all healthcare AI**: imaging, EHR, signals, genomics, mobile health, language models.
 
-For medical imaging only, a separate FUTURE-AI work stream published **methods** for implementing the recommendations in radiology: Kondylakis H, Osuala R, et al., *IEEE JBHI* 2026;30(3):2299–2315, doi:10.1109/JBHI.2025.3614546. Use it to suggest *how* to meet a recommendation for an imaging tool. It never adds requirements, and it does not apply to non-imaging tools. The older 54-item imaging checklist (2021, future-ai.eu/checklist) was a precursor that evolved into the BMJ recommendations; do not assess against it.
+For medical imaging only, a separate FUTURE-AI work stream published **methods** for implementing the recommendations in radiology: Kondylakis H, Osuala R, et al., *IEEE JBHI* 2026;30(3):2299–2315. Use it to suggest *how* to meet a recommendation for an imaging tool. It never adds requirements, and it does not apply to non-imaging tools. The older 54-item imaging checklist (2021) was a precursor that evolved into the BMJ recommendations; do not assess against it.
 
 This skill turns the guideline into evidence-based assessments, plans and documents. Its value lies in three things: judging each recommendation against real evidence, applying the right expectations for the tool's maturity, and producing outputs that are actionable and honest about what can and cannot be concluded.
 
@@ -45,9 +45,9 @@ Several modes combine naturally: an appraisal (A) often ends with an action plan
 ## Step 2. Gather the evidence properly
 
 - **Read the whole source**, not just the abstract: methods, results, discussion and limitations, data and code availability, ethics, funding and conflicts, supplementary material and appendices. Many items (eg, G1, G6, T1) are only visible in back matter or supplements. For a long PDF, use whatever PDF tools are available to search it fully.
-- **For a released model**, read the model card or README, licence, intended-use statement, training and evaluation data descriptions, changelog, issues on known failures, and any linked paper or regulatory summary (eg, FDA 510(k) or De Novo summary, instructions for use). If only a URL is given, fetch it, and follow links to the paper and documentation.
+- **For a released model**, read the model card or repository documentation, licence, intended-use statement, training and evaluation data descriptions, release notes, reported issues on known failures, and any associated paper or regulatory summary (eg, FDA 510(k) or De Novo summary, instructions for use). If the user points only to the model's page, read it and follow its references to the paper and documentation.
 - **For the user's own project**, ask rather than assume; request the documents that exist (protocol, data management plan, risk file, evaluation plan).
-- **Record where each piece of evidence came from** (section, page, table, URL), as you go.
+- **Record where each piece of evidence came from** (section, page, table, or source page), as you go.
 - If the user shares patient-level data, you do not need it for this assessment. Work from documents and descriptions.
 
 ## Step 3. Establish intended use and maturity
@@ -121,4 +121,4 @@ Take the most reasonable reading (eg, appraise a paper with the Research column 
 ## Companion tools
 
 - **SynTRUST** (`syntrust-assessment` skill in this plugin): when the work proposes or relies on generative models, synthetic data, image translation or adversarial training, assess the validation rigour of those components with SynTRUST as well. `related-frameworks.md` maps SynTRUST measures to FUTURE-AI items.
-- **FRD** (Fréchet Radiomic Distance plugin, if installed): to quantify dataset shift between sites or scanners (supports Un3, R1, R3), check synthetic data against real data, or flag out-of-domain inputs (T3).
+- **FRD** (Fréchet Radiomic Distance plugin, if the user has it): to quantify dataset shift between sites or scanners (supports Un3, R1, R3), check synthetic data against real data, or flag out-of-domain inputs (T3).

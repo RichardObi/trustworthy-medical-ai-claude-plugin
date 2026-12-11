@@ -7,7 +7,7 @@ description: Assess or design the validation of medical image synthesis and adve
 
 SynTRUST (Synthesis Study Trustworthiness Test) is a meta-analysis framework for judging how rigorously a study validates generative models, synthetic data or adversarial training in medical imaging. It has 26 measures under five principles (**T**horoughness, **R**eproducibility, **U**sefulness, **S**calability, **T**enability), each rated 1 essential, 2 desirable or 3 recommended. It was derived from a review of 164 cancer imaging publications, refined to extend the FUTURE-AI imaging recommendations, and applied to 16 representative studies.
 
-Source: Osuala R, Kushibar K, Garrucho L, Linardos A, Szafranowska Z, Klein S, Glocker B, Diaz O, Lekadir K. *Medical Image Analysis* 2023;84:102704. doi:10.1016/j.media.2022.102704 (open access, CC BY).
+Source: Osuala R, Kushibar K, Garrucho L, Linardos A, Szafranowska Z, Klein S, Glocker B, Diaz O, Lekadir K. *Medical Image Analysis* 2023;84:102704 (open access, CC BY).
 
 The authors present SynTRUST both as a **way to evaluate studies** and as a **guideline for designing new ones**. This skill supports both, and keeps judgments tied to evidence and calibrated to how the authors applied their own framework.
 
@@ -38,15 +38,15 @@ Then decide scope with `applications.md`: in original scope (generative models, 
 ## Step 2. Gather the evidence
 
 - Read the whole study: methods, data and split descriptions, results tables, supplements, data and code availability statements and the limitations section. Evidence for Th1, Th3, Th5 and R2–R4 is often in tables, footnotes or the supplement.
-- Check links when you can (repository exists and contains the method; weights are downloadable; the dataset is public). If you cannot check, report what the paper states and mark it as unverified.
-- For releases (mode C), read the model card or README, licence, training data description and any linked paper.
+- Check availability claims when you can (repository exists and contains the method; weights are publicly available; the dataset is public). If you cannot check, report what the paper states and mark it as unverified.
+- For releases (mode C), read the model card or repository documentation, licence, training data description and any associated paper.
 - Record the location of each piece of evidence as you go.
 
 ## Step 3. Judge all 26 measures
 
 Go in order Th1–Th8, R1–R4, U1–U4, S1–S5, Te1–Te5, using `measures.md`:
 
-- **Status**: Met · Partially met · Not met · Not reported · Not applicable (with a reason). Every Met or Partially met needs a location in the source (section, table, figure or page) and a short quote or paraphrase. This includes availability measures (R2–R4): cite where the paper names the dataset, code or weights, and then the URL you checked. If the paper does not mention a resource that you verified is public, cite the verified URL and say that the paper does not link it. If you cannot point to evidence, the status is Not reported.
+- **Status**: Met · Partially met · Not met · Not reported · Not applicable (with a reason). Every Met or Partially met needs a location in the source (section, table, figure or page) and a short quote or paraphrase. This includes availability measures (R2–R4): cite where the paper names the dataset, code or weights, and then the location you checked. If the paper does not mention a resource that you verified is public, cite where you verified it and say that the paper does not point to it. If you cannot point to evidence, the status is Not reported.
 - **Calibrate to the authors' strictness**, from `calibration-examples.md`:
   - Th1 hinges on at least 30 test *patients* in total, added up across all test sets and folds (two test sets of 18 and 21 pass); many images from few patients fails. For 3D data, count volumes as cases. When a public image-level dataset gives no patient counts, a test split of about 20% with well over 100 images passes.
   - Th2 counts metric families: sensitivities at several operating points plus their average are one metric.
@@ -99,4 +99,4 @@ Assume the full 26-measure appraisal for a single study, or the 14-measure paper
 ## Companion tools
 
 - **FUTURE-AI** (`future-ai-assessment` skill in this plugin): when the synthesis or adversarial method feeds a clinical AI tool, assess the tool's lifecycle trustworthiness with FUTURE-AI as well. SynTRUST extends the FUTURE-AI imaging recommendations for synthesis studies.
-- **FRD** (Fréchet Radiomic Distance plugin, if installed): compute radiomics-based distances between real and synthetic sets, rank the features that differ most, and flag out-of-domain synthetic images. Useful for Th2, U2 (correlate with downstream metrics), U4 and S3.
+- **FRD** (Fréchet Radiomic Distance plugin, if the user has it): compute radiomics-based distances between real and synthetic sets, rank the features that differ most, and flag out-of-domain synthetic images. Useful for Th2, U2 (correlate with downstream metrics), U4 and S3.

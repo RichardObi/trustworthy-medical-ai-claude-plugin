@@ -1,6 +1,6 @@
 # Methods for implementing FUTURE-AI in medical imaging
 
-**Source:** Kondylakis H, Osuala R, Puig-Bosch X, Lazrak N, Diaz O, Kushibar K, et al., Lekadir K. A review of methods for trustworthy AI in medical imaging: the FUTURE-AI guidelines. *IEEE J Biomed Health Inform* 2026;30(3):2299–2315. doi:10.1109/JBHI.2025.3614546. Open access under CC BY-NC-ND 4.0.
+**Source:** Kondylakis H, Osuala R, Puig-Bosch X, Lazrak N, Diaz O, Kushibar K, et al., Lekadir K. A review of methods for trustworthy AI in medical imaging: the FUTURE-AI guidelines. *IEEE J Biomed Health Inform* 2026;30(3):2299–2315. Open access under CC BY-NC-ND 4.0.
 
 This file summarises that paper's guidance in this skill's own words and points to it. It does not reproduce the paper's tables; for the full method overviews (Tables I–VII), the EU AI Act mapping (Table VIII), the regulation list (Table IX) and the prioritisation example (Table X), cite and link the paper.
 
@@ -8,7 +8,7 @@ This file summarises that paper's guidance in this skill's own words and points 
 
 - **The BMJ guideline (Lekadir et al. 2025) stands on its own.** It applies to all healthcare AI (imaging, EHR, genomics, mobile health, signals, language models) and is the instrument this skill assesses against. Never require imaging methods for a non-imaging tool.
 - **Kondylakis et al. explain how to implement those recommendations in medical imaging and radiology.** It comes from a separate FUTURE-AI work stream that combined expert consensus, a structured literature review and experience from EU projects (eg, PRIMAGE, ProCAncer-I, EUCAIM). The BMJ guideline says *what* to address; this paper suggests *how* to address it for images.
-- **History:** an earlier imaging-specific checklist (arXiv 2109.09658, 2021; still online as a 54-item self-assessment at future-ai.eu/checklist) was a precursor. Through the consensus process it evolved into the 30 BMJ recommendations, so it is superseded as an assessment instrument. If a user brings answers to that older checklist, map them to the nearest BMJ recommendation and say the BMJ version is current.
+- **History:** an earlier imaging-specific checklist (arXiv 2109.09658, 2021; the consortium still offers it as a 54-item self-assessment) was a precursor. Through the consensus process it evolved into the 30 BMJ recommendations, so it is superseded as an assessment instrument. If a user brings answers to that older checklist, map them to the nearest BMJ recommendation and say the BMJ version is current.
 
 ## Contents
 

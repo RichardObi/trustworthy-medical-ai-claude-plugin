@@ -1,6 +1,6 @@
 # The 26 SynTRUST measures: definitions, judging rules and calibration
 
-Source: Osuala R, Kushibar K, Garrucho L, Linardos A, Szafranowska Z, Klein S, Glocker B, Diaz O, Lekadir K. Data synthesis and adversarial networks: A review and meta-analysis in cancer imaging. *Medical Image Analysis* 2023;84:102704. doi:10.1016/j.media.2022.102704. arXiv:2107.09543. Open access (CC BY).
+Source: Osuala R, Kushibar K, Garrucho L, Linardos A, Szafranowska Z, Klein S, Glocker B, Diaz O, Lekadir K. Data synthesis and adversarial networks: A review and meta-analysis in cancer imaging. *Medical Image Analysis* 2023;84:102704. arXiv 2107.09543. Open access (CC BY).
 
 Principle names, IDs, ratings and definitions are reproduced from the paper's Table 7. Everything under "How to judge", "Calibration" and "Beyond imaging" is this skill's operational guidance: it is grounded in the paper's meta-analysis (section 5.3) and in the authors' per-study rating notes (comments in the arXiv v2 LaTeX source, paraphrased in `calibration-examples.md`) where indicated, and otherwise an interpretation that must not be presented as part of the original framework.
 
@@ -52,7 +52,7 @@ Every Met or Partially met needs a location and short quote or paraphrase as evi
 ## 3. Thoroughness: validity of experiments
 
 ### Th1 — Minimum test set size (Essential)
-**Definition:** Representative test set size should allow confident conclusions (e.g., >30 cases, >100 images, >=20% of training data).
+**Definition:** Representative test set size should allow confident conclusions (eg, >30 cases, >100 images, >=20% of training data).
 - **How to judge:** count distinct *patients (cases)* and *images* across **all** held-out data the study's claims are tested on, added up over its test sets and folds. The patient count is the binding criterion: the paper failed studies with more than 100 test images but fewer than 30 patients in total.
   - *Add up across test sets and folds.* The authors rated positive two separate test sets of 18 and 21 subjects (39 in total), and 5-fold cross-validation whose folds of 16–17 patients sum to more than 30. They rated negative three tasks with 8, 4 and unreported test patients, and a study of 18 subjects in total even though every subject was tested by leave-one-out.
   - *Count volumes as cases for 3D data:* 41 MRI volumes of 41 patients tested across folds was positive.
@@ -61,14 +61,14 @@ Every Met or Partially met needs a location and short quote or paraphrase as evi
 - **Evidence cues:** dataset and split tables, "test set comprised…", per-patient vs per-slice counts.
 
 ### Th2 — Multi-metric reporting (Essential)
-**Definition:** Multiple standardised metrics (e.g., FID, SSIM, downstream task metric) evaluate the synthesis method (e.g., >=2).
+**Definition:** Multiple standardised metrics (eg, FID, SSIM, downstream task metric) evaluate the synthesis method (eg, >=2).
 - **How to judge:** at least two standardised metrics that evaluate the *synthesis or adversarial method*. They can be image-quality metrics and/or downstream metrics. Custom, unvalidated scores do not count as standardised.
   - *Count metric families, not numbers.* Points on one curve and the summary of that curve are one metric: the one failure reported detection sensitivity at several false-positive rates and their average (the CPM score), which the authors counted as a single metric. Metrics that answer different questions count separately: PSNR and SSIM; Dice and Hausdorff distance; AUC and sensitivity; precision, recall and F1 with fairness gaps; image metrics with a downstream metric or a reader score.
 - **Calibration:** 15 of 16 met it.
 
 ### Th3 — Multiple result validation runs (Desirable)
-**Definition:** Mean & variance over multiple runs to be reported for all metrics (e.g., >=3 random seeds, or >=5-fold cross-validation).
-- **How to judge:** mean and spread (SD, CI) across repeated runs or folds for the reported metrics. The numbers in the definition are indicative ("e.g."): the authors rated positive a study using 2-fold cross-validation with fixed folds across all experiments and repeated baseline runs. What clearly fails is a single static train/test split with no repetition, even with a large test set. Spread across *images* within one run is not spread across runs.
+**Definition:** Mean and variance over multiple runs to be reported for all metrics (eg, >=3 random seeds, or >=5-fold cross-validation).
+- **How to judge:** mean and spread (SD, CI) across repeated runs or folds for the reported metrics. The numbers in the definition are indicative ("eg"): the authors rated positive a study using 2-fold cross-validation with fixed folds across all experiments and repeated baseline runs. What clearly fails is a single static train/test split with no repetition, even with a large test set. Spread across *images* within one run is not spread across runs.
 - **Calibration:** 8 of 16 failed, mostly because of a single static split.
 
 ### Th4 — Fair baseline comparison (Desirable)
@@ -85,11 +85,11 @@ Every Met or Partially met needs a location and short quote or paraphrase as evi
 - **Calibration:** 9 of 16 failed. Studies usually avoided leakage but split randomly or did not say how the test set was built, so leakage-free alone is Partially met.
 
 ### Th6 — Statistical significance testing (Recommended)
-**Definition:** Validation that reported performance variation & improvements are statistically significant.
+**Definition:** Validation that reported performance variation and improvements are statistically significant.
 - **How to judge:** appropriate tests or confidence intervals for the claimed improvements (paired tests across patients or folds, bootstrap CIs), ideally with multiple-comparison handling.
 
 ### Th7 — Ablation study of key components (Recommended)
-**Definition:** Testing removal of both downstream & generative model parts for insight on impact.
+**Definition:** Testing removal of both downstream and generative model parts for insight on impact.
 - **How to judge:** ablations of the generative or adversarial components (losses, modules, conditioning) *and* of their contribution to the downstream task (eg, training with vs without synthetic data).
 
 ### Th8 — Effect of varying training set sizes (Recommended)
@@ -99,7 +99,7 @@ Every Met or Partially met needs a location and short quote or paraphrase as evi
 ## 4. Reproducibility: transparency of study
 
 ### R1 — Detailed reporting of design decisions (Essential)
-**Definition:** Study design & experiments are defined & reported with rationales and attention to detail.
+**Definition:** Study design and experiments are defined and reported with rationales and attention to detail.
 - **How to judge:** architecture, losses, hyperparameters, training schedule, preprocessing, data selection, and the reasons for key choices, in enough detail to re-implement.
 - **Calibration:** all 16 met it; this is a low bar for well-published studies, so fail it only when key details are missing.
 
@@ -117,7 +117,7 @@ Every Met or Partially met needs a location and short quote or paraphrase as evi
 
 ### R4 — Public availability of model weights (Recommended)
 **Definition:** Sharing of model weights for reusing the trained model for faster and sustainable reproducing of experiments.
-- **How to judge:** trained weights downloadable (repository release, model zoo such as medigan or Hugging Face, Zenodo), ideally with licence and usage instructions.
+- **How to judge:** trained weights publicly available (repository release, model zoo such as medigan or Hugging Face, Zenodo), ideally with licence and usage instructions.
 
 ## 5. Usefulness: versatility of synthesis method
 
@@ -131,7 +131,7 @@ Every Met or Partially met needs a location and short quote or paraphrase as evi
 - **Calibration:** 15 of 16 met it.
 
 ### U2 — Quantitative quality measurement (Desirable)
-**Definition:** Assessment of synthetic data quality (e.g., via FID) or adversarial loss and their correlation with downstream task metrics.
+**Definition:** Assessment of synthetic data quality (eg, via FID) or adversarial loss and their correlation with downstream task metrics.
 - **How to judge:** Met needs (a) a quantitative assessment of synthetic-data quality, or of the adversarial loss or discriminator behaviour, **and** (b) a measure of usefulness for a clinical task (U1) on the same outputs or runs, **presented so that their relation can be judged**: a computed correlation, one plotted against the other across checkpoints, models or settings, or the two shown side by side. The authors' ratings follow this pattern across all 16 studies:
   - *Rated positive:* discriminator accuracy tracked against segmentation Dice across adaptation settings; a critic's predicted fairness correlated with measured fairness; translation error plotted against a downstream classifier's results; the discriminator losses shown next to the task (L1) loss over training, with a visible relation; and six image metrics reported with a radiologist study of the same translated outputs.
   - *Rated negative:* similarity metrics alone (eg, PSNR and SSIM) with nothing else to relate them to; downstream results with no separate quality assessment; quality and task results from separate experiments; loss ablations without any analysis of the adversarial loss; and no clinical task at all (then there is nothing to relate quality to, even with FID and an observer study).
@@ -145,13 +145,13 @@ Every Met or Partially met needs a location and short quote or paraphrase as evi
 - **How to judge:** a reader or observer study with clinicians (eg, visual Turing test, Likert ratings of realism or diagnostic quality), ideally blinded with several readers and agreement statistics. Authors' own visual inspection does not count.
 
 ### U4 — Mode collapse analysis (Recommended)
-**Definition:** Diversity of generative model modes is analysed (e.g., via visual inspection and t-sne of synthetic & real distributions).
+**Definition:** Diversity of generative model modes is analysed (eg, via visual inspection and t-sne of synthetic and real distributions).
 - **How to judge:** an explicit diversity or coverage analysis: embeddings (t-SNE, UMAP) of real vs synthetic, recall or coverage metrics, intra-set similarity (eg, MS-SSIM), nearest-neighbour inspection. For adversarial training without generation, usually Not applicable.
 
 ## 6. Scalability: transferability of methodology
 
 ### S1 — Real-world representing data (Essential)
-**Definition:** Evaluation on cases & samples highly representative of medically-relevant real-world clinical data.
+**Definition:** Evaluation on cases and samples highly representative of medically-relevant real-world clinical data.
 - **How to judge:** evaluation on real clinical data representative of the target use (not toy data, phantoms only or heavily filtered convenience subsets).
 - **Calibration:** all 16 met it.
 
@@ -165,32 +165,32 @@ Every Met or Partially met needs a location and short quote or paraphrase as evi
 - **How to judge:** results reported *per centre* (or per scanner or vendor), not just pooled multi-centre data.
 
 ### S4 — Multi-downstream task evaluation (Recommended)
-**Definition:** Evaluate generative model versatility via test with multiple downstream models & tasks (e.g. segmentation, classification).
+**Definition:** Evaluate generative model versatility via test with multiple downstream models and tasks (eg, segmentation, classification).
 - **How to judge:** at least two downstream tasks, or several downstream architectures for one task.
 
 ### S5 — Downstream task robustness evaluation (Recommended)
-**Definition:** Performance variation test for simulated train & test acquisition, manifestation, population, annotation, prevalence shifts.
+**Definition:** Performance variation test for simulated train and test acquisition, manifestation, population, annotation, prevalence shifts.
 - **How to judge:** experiments that simulate or exploit shifts between training and test data (scanner or protocol, disease manifestation, population, label noise or annotation style, prevalence) and report the downstream effect.
 
 ## 7. Tenability: acceptability of trained model
 
 ### Te1 — Condition adherence testing (Essential)
-**Definition:** Test of preciseness & reliability of presence of (input) conditions in the (synthetic) data (e.g., via classification).
+**Definition:** Test of preciseness and reliability of presence of (input) conditions in the (synthetic) data (eg, via classification).
 - **How to judge:** for conditional models, evidence that generated data actually show the requested condition (class, lesion, mask, attribute, target modality or contrast), eg, with a classifier, segmentation overlap with the conditioning mask, or paired metrics against ground truth in translation. *Interpretation for other study types:* for unconditional generators, whether outputs are verified to belong to the intended class or domain; for adversarial training (domain adaptation, bias-free representations), whether the property the adversary should enforce (domain invariance, removal of a protected attribute) is verified.
 - **Calibration:** all 16 met it.
 
 ### Te2 — Bias awareness analysis (Desirable)
-**Definition:** Discussion & analysis how bias from dataset (e.g., age, gender, ethnicity, in/exclusion criteria) transfers into model.
+**Definition:** Discussion and analysis how bias from dataset (eg, age, gender, ethnicity, in/exclusion criteria) transfers into model.
 - **How to judge:** an analysis of dataset bias and its transfer into the generator or downstream model: dataset statistics by subgroup, performance shifts on subgroups, effects of inclusion and exclusion criteria. A generic limitation sentence is Partially met at most.
   - The authors looked for bias tied to patients or data selection (age, sex, ethnicity, skin type, sites, inclusion and exclusion criteria). They did not credit an analysis of class prevalence alone (eg, varying the share of healthy and diseased images in training), even a central one; rate it Partially met and recommend a patient-attribute analysis.
 - **Calibration:** 15 of 16 failed; the most neglected desirable measure.
 
 ### Te3 — Model hallucination tendency analysis (Recommended)
-**Definition:** Analysis of undesired removal/addition of features such as artifacts or tumours (e.g., via inspection or classification).
+**Definition:** Analysis of undesired removal/addition of features such as artifacts or tumours (eg, via inspection or classification).
 - **How to judge:** a deliberate test for hallucinated or removed findings (eg, tumours erased or added in translation, artefacts introduced), by expert inspection, lesion detectors or classifiers. Background: distribution-matching losses can hallucinate features in medical image translation (Cohen et al., MICCAI 2018, one of the paper's rated studies).
 
 ### Te4 — Fairness variation testing (Recommended)
-**Definition:** Change in fairness is measured for generative/adversarial model intervention (e.g., via equalised odds in downstream task).
+**Definition:** Change in fairness is measured for generative/adversarial model intervention (eg, via equalised odds in downstream task).
 - **How to judge:** subgroup fairness of the downstream model measured with and without the generative or adversarial intervention (eg, equalised odds, TPR gap).
 
 ### Te5 — Privacy preservation testing (Recommended)

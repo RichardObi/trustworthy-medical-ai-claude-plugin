@@ -66,7 +66,7 @@ Risks and fallbacks: what to do if a measure cannot be met, and how to report it
 ## 3. Audit of a released generative model or synthetic dataset
 
 ```
-Artefact: <model zoo entry | repository | Hugging Face card | synthetic dataset>, <URL>, <version>, <date accessed>
+Artefact: <model zoo entry | repository | Hugging Face card | synthetic dataset>, <where it is published>, <version>, <date accessed>
 Licence (code / weights / synthetic data) and training-data terms: <...>
 Linked publication(s): <...>
 ```

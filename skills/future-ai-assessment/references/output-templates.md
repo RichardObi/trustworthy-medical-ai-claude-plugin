@@ -1,6 +1,6 @@
 # Output templates for FUTURE-AI work
 
-Pick the template that matches the mode chosen in SKILL.md. Adapt headings to the user's purpose, but keep the per-recommendation table, the evidence column and the caveats. Status values are always one of: **Addressed**, **Partially addressed**, **Not addressed**, **Not reported**, **Not expected yet**, **Not applicable**, **Cannot assess from this source**.
+Pick the template that matches the mode chosen in the skill's main file. Adapt headings to the user's purpose, but keep the per-recommendation table, the evidence column and the caveats. Status values are always one of: **Addressed**, **Partially addressed**, **Not addressed**, **Not reported**, **Not expected yet**, **Not applicable**, **Cannot assess from this source**.
 
 ## Contents
 
@@ -51,7 +51,7 @@ Framework: Lekadir et al., BMJ 2025;388:e081554 (FUTURE-AI).
 Same table as above, plus a release-specific header:
 
 ```
-Artefact audited: <model card / repository / Hugging Face page / instructions for use / regulatory summary / vendor documentation>, <URL or file>, <version or commit>, <date accessed>
+Artefact audited: <model card / repository / Hugging Face page / instructions for use / regulatory summary / vendor documentation>, <location or file>, <version or commit>, <date accessed>
 Licence and access: <licence for code and weights; access conditions>
 Regulatory status (as stated by the source): <eg, CE class IIa under MDR; FDA 510(k) K…; research use only>
 Documentation completeness (T2): information leaflet <y/n>, technical documentation or model card <y/n>, publication following reporting guideline <y/n>, risk management file <y/n or not public>

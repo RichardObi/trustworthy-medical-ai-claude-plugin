@@ -1,6 +1,6 @@
 # The 30 FUTURE-AI recommendations: what each asks and what evidence counts
 
-Source: Lekadir K, et al. FUTURE-AI: international consensus guideline for trustworthy and deployable artificial intelligence in healthcare. *BMJ* 2025;388:e081554. doi:10.1136/bmj-2024-081554. Table 2 titles and compliance levels are reproduced; descriptions are condensed and adapted under CC BY-NC 4.0. The BMJ article is the authoritative version. Where the arXiv preprint (2309.12325v3) differs, follow the BMJ version.
+Source: Lekadir K, et al. FUTURE-AI: international consensus guideline for trustworthy and deployable artificial intelligence in healthcare. *BMJ* 2025;388:e081554. Table 2 titles and compliance levels are reproduced; descriptions are condensed and adapted under CC BY-NC 4.0. The BMJ article is the authoritative version. Where the arXiv preprint (2309.12325v3) differs, follow the BMJ version.
 
 ## Contents
 
@@ -165,7 +165,7 @@ Principle: end users should be able to use the tool efficiently and safely in th
 ### Us2 — Establish mechanisms for human-AI interactions and oversight (Res +, Dep ++)
 
 - **What it asks:** interfaces that let users operate the model, annotate inputs in a standardised way, and verify inputs and results; human-in-the-loop checks (flagging biases, errors or implausible explanations) and the ability to overrule the AI. Oversight should be use-case specific and revisited over time (links to T4).
-- **Evidence that counts:** described interface or API, override and correction mechanisms, quality-control steps for users, feedback channels.
+- **Evidence that counts:** described user or programming interface, override and correction mechanisms, quality-control steps for users, feedback channels.
 
 ### Us3 — Provide training materials and activities (Res +, Dep ++)
 
@@ -267,7 +267,7 @@ Principle: the tool should provide clinically meaningful information about the l
 - The consortium had 117 experts from 50 countries; the process took 24 months and a modified Delphi approach; every recommendation was approved with less than 5% disagreement.
 - FUTURE-AI is a best-practice guideline for developing and deploying trustworthy AI. It is *not* a reporting guideline (those are TRIPOD+AI, CLAIM, CONSORT-AI and others, which T2 asks you to follow), it defines no numeric score, and it confers no certification.
 - The first recommendation of each principle (F1, Un1, T1, Us1, R1, E1) asks the team to define what the principle means for *their* use case. Judge later items against what was defined there.
-- FUTURE-AI is meant as a living framework; the consortium hosts updates and a self-assessment checklist at future-ai.eu.
+- FUTURE-AI is meant as a living framework; the FUTURE-AI Consortium publishes updates and a self-assessment checklist.
 
 ## 11. Key terms (from the FUTURE-AI glossary, condensed)
 
@@ -286,5 +286,5 @@ Mention these when users over-interpret an assessment:
 - Applicability varies by use case, and standards for several recommendations do not yet exist or are changing; the guideline deliberately avoids prescribing techniques.
 - Integration into regulatory procedures is future work; liability (who audits, who is accountable for errors) is unresolved; current regulation limits post-release model updates, which conflicts with continuous local fine-tuning.
 - Implementation can be costly, which may widen gaps for small developers and resource-limited health systems; adopting the recommendations early is argued to be cheaper than retrofitting.
-- FUTURE-AI is a living framework; check future-ai.eu for updates.
+- FUTURE-AI is a living framework; check the consortium's latest guidance for updates.
 

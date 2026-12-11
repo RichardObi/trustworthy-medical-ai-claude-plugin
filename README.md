@@ -57,15 +57,9 @@ skills/
 
 The plugin contains only instructions (Markdown) and a manifest (JSON). It has no server, runs no code of its own and collects no data. Claude reads the documents you give it, or public pages you point it to, with its usual tools. You do not need to share patient data for any of these tasks.
 
-## Install
+## Where to get it
 
-- **claude.ai, Claude Desktop and Cowork:** find **Trustworthy Medical AI** under **Customize > Plugins** once the directory listing is live, or upload the plugin zip there.
-- **Claude Code:**
-
-  ```
-  /plugin marketplace add RichardObi/trustworthy-medical-ai-claude-plugin
-  /plugin install trustworthy-medical-ai@trustworthy-medical-ai
-  ```
+Find **Trustworthy Medical AI: FUTURE-AI and SynTRUST** in Claude's plugin directory.
 
 Works well with the **FRD: Fréchet Radiomic Distance** plugin. FRD computes radiomics-based distances between real and synthetic or multi-site image sets, which supports several SynTRUST and FUTURE-AI items.
 
@@ -99,7 +93,7 @@ Also used: Kondylakis H, Osuala R, et al. A review of methods for trustworthy AI
 
 ## Licence and attribution
 
-This plugin is released under the [Creative Commons Attribution-NonCommercial 4.0 International licence](LICENSE) (CC BY-NC 4.0).
+This plugin is released under the Creative Commons Attribution-NonCommercial 4.0 International licence (CC BY-NC 4.0).
 
 - The FUTURE-AI content (recommendation titles, compliance ratings, and the adapted practical steps from Tables 2–6) is adapted from Lekadir et al., *BMJ* 2025;388:e081554, published under CC BY-NC 4.0. Changes: condensed, reorganised and annotated with assessment guidance.
 - The SynTRUST content (principle names, measure IDs, ratings and definitions from Table 7, and the study ratings from Tables 8–9) is from Osuala et al., *Medical Image Analysis* 2023;84:102704, published under CC BY. Changes: annotated with judging rules and calibration notes.

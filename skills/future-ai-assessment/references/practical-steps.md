@@ -19,16 +19,16 @@ Starts human-centred and risk-aware: engage stakeholders and analyse clinical, t
 
 **G1 Engage interdisciplinary stakeholders**
 - Identify all relevant stakeholders → patients, GPs, nurses, ethicists, data managers
-- Provide information on the AI tool and on AI → educational seminars, training materials, webinars
-- Set up communication channels → regular meetings, one-to-one interviews, virtual platform
+- Provide information on the AI tool and on AI → educational seminars, training materials, recorded talks
+- Set up communication channels → regular meetings, one-to-one interviews, a shared collaboration space
 - Organise co-creation consensus meetings → eg, one-day workshop with about 15 multidisciplinary stakeholders
-- Gather feedback qualitatively → online surveys, focus groups, narrative interviews
+- Gather feedback qualitatively → surveys, focus groups, narrative interviews
 
 **Us1 Define intended use and user requirements**
 - Define the clinical need and the tool's goal → risk prediction, disease detection, image quantification
 - Define the end users → patients, cardiologists, radiologists, nurses
 - Define the model's inputs → symptoms, vital signs, ECG, image scan, genetic test
-- Define functionalities and interfaces → data upload, prediction, explanation, uncertainty estimation
+- Define functionalities and interfaces → data input, prediction, explanation, uncertainty estimation
 - Define requirements for human oversight → visual quality control, manual corrections
 - Adjust requirements for each end-user subgroup → by role, age group, digital literacy
 
@@ -121,7 +121,7 @@ Collect representative data for training and testing, and implement a developmen
 
 **Us2 Establish mechanisms for human-AI interaction**
 - Standardise preprocessing and labelling → preprocessing pipeline, labelling plug-in
-- Interface for using the model → API
+- Interface for using the model → programming interface
 - Interfaces for explanations → visual explanations, heatmaps, feature-importance bars
 - User-centred quality control of results → visual QC, uncertainty estimation
 - User feedback mechanism → feedback interface
@@ -137,7 +137,7 @@ Examine every dimension of trustworthiness, not only performance, and produce th
 - Choose metrics → eg, F1 for classification, concordance index for survival, statistical parity for fairness
 
 **Un3 Evaluate using external datasets and/or multiple sites**
-- Identify public datasets → eg, The Cancer Imaging Archive, UK Biobank, M&Ms, MAMA-MIA, BraTS
+- Identify public datasets → eg, The Cancer Imaging Archive, UK Biobank, the multi-vendor cardiac MRI challenge (MnMs), MAMA-MIA, BraTS
 - Identify external private datasets → new prospective data from the same or a different centre
 - Select multiple evaluation sites → eg, three sites in one country, five sites in two countries
 - Check that data and sites reflect real-world variation → demographics, clinicians, equipment
@@ -202,7 +202,7 @@ Ensure local validity, train users, implement monitoring, and secure regulatory 
 - Detect implausible outputs → post-processing sanity checks, anomaly detection
 - Calibrated uncertainty → per patient or per data point
 - Continuous quality monitoring → real-time dashboard of data quality and performance
-- User issue reporting → feedback portal
+- User issue reporting → feedback form in the tool
 
 **T4 Periodic auditing and updating**
 - Audit schedule → biannual or annual
@@ -225,7 +225,7 @@ Ensure local validity, train users, implement monitoring, and secure regulatory 
 
 **Us3 Provide training**
 - User manuals → instructions, capabilities, limitations, troubleshooting, examples, case studies
-- Training materials and activities → online courses, workshops, hands-on sessions
+- Training materials and activities → self-paced courses, workshops, hands-on sessions
 - Accessible formats and languages → text, video, audio; several languages
 - Role-specific training → modules for specialists, nurses, patients
 - AI and health literacy → application-specific AI concepts (eg, radiomics, explainability), AI-assisted decision-making

@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.0.1
+
+Wording changes for the directory's policy check, which does not accept commands, setup steps or web addresses in a plugin's text. The assessment content is unchanged.
+
+- **Getting the plugin:** the description page now points to Claude's plugin directory instead of listing commands.
+- **Citations** in the skills are plain text (authors, journal, year, volume, pages) without DOIs, and arXiv numbers are written without a colon. The skills no longer give the consortium's web address.
+- **Wording:** the skills no longer name plugin files or manifest fields, and phrases the check can read as downloads or web addresses are rephrased (for example webinars, online surveys and courses, feedback portal, programming interface).
+- **Typography:** ampersands are written as "and", including in the reproduced SynTRUST definitions, whose wording is otherwise verbatim, where "for example" is also written without dots; "R&D" is spelled out.
+- **Manifest:** version 1.0.1, with fewer link fields; the listing's links are kept by the directory.
+
 ## 1.0.0
 
 First release.

@@ -5,7 +5,7 @@ FUTURE-AI rates every recommendation separately for **research / proof-of-concep
 - **Proof-of-concept AI**: developed at a low machine learning technology readiness level (ML-TRL 1–4) to show the feasibility of a new AI method or concept.
 - **Deployable AI**: developed at a high technology readiness level (TRL 5–9) and intended for clinical deployment.
 
-The level scale is the Machine Learning Technology Readiness Levels framework (MLTRL) of Lavin et al., *Nature Communications* 2022;13:6039, doi:10.1038/s41467-022-33128-9. Level names below are MLTRL's. The "medical AI indicators" are this skill's heuristics for recognising a level from a paper, report or model release. They are not part of FUTURE-AI or MLTRL, so present any level you assign as an estimate with the evidence behind it.
+The level scale is the Machine Learning Technology Readiness Levels framework (MLTRL) of Lavin et al., *Nature Communications* 2022;13:6039. Level names below are MLTRL's. The "medical AI indicators" are this skill's heuristics for recognising a level from a paper, report or model release. They are not part of FUTURE-AI or MLTRL, so present any level you assign as an estimate with the evidence behind it.
 
 ## Contents
 
@@ -21,10 +21,10 @@ The level scale is the Machine Learning Technology Readiness Levels framework (M
 |---|---|---|---|---|
 | 0 | First principles | Literature, theory, data understanding; no working model yet | Idea, grant proposal, study protocol, data access requests | Design-phase items only |
 | 1 | Goal-oriented research | Low-level experiments on model properties, with sample or even synthetic data | Early experiments, toy or small convenience datasets, method papers on public benchmarks | Research |
-| 2 | Proof of principle | Active R&D in testbeds or simulated data close to real conditions; research requirements with verification and validation steps | Method paper with internal validation on realistic data; ablations | Research |
+| 2 | Proof of principle | Active research and development in testbeds or simulated data close to real conditions; research requirements with verification and validation steps | Method paper with internal validation on realistic data; ablations | Research |
 | 3 | System development | Prototype-calibre code: tested, documented, interoperable | Released research code with tests and documentation, reproducible pipeline | Research |
-| 4 | Proof of concept | Demonstration in a real scenario on real, representative data; first contact with stakeholders outside R&D | Retrospective study on real clinical data, ideally multi-centre or externally validated; clinician-defined task | Research |
-| 5 | ML capability | A specific capability, beyond an isolated model; hand-off from R&D toward product | Clinical capability defined with users; external validation; intended use and users specified; product planning | Deployable |
+| 4 | Proof of concept | Demonstration in a real scenario on real, representative data; first contact with stakeholders outside research and development | Retrospective study on real clinical data, ideally multi-centre or externally validated; clinician-defined task | Research |
+| 5 | ML capability | A specific capability, beyond an isolated model; hand-off from research and development toward product | Clinical capability defined with users; external validation; intended use and users specified; product planning | Deployable |
 | 6 | Application development | Product-calibre software, specifications, APIs, test coverage; explanations validated with end users if needed | Clinical software with QMS-style development, usability and explanation studies, risk management | Deployable |
 | 7 | Integrations | Integration into existing production systems; scenario and data-slice tests, risk quantification | Integration with PACS, EHR or hospital IT; silent or shadow-mode runs; local validation | Deployable |
 | 8 | Flight-ready | Works in final form under expected conditions; deployment tests (A/B, shadow, canary); CI/CD stress testing | Prospective clinical validation, pivotal study, regulatory submission or clearance (eg, CE marking under MDR, FDA 510(k) or De Novo) | Deployable |

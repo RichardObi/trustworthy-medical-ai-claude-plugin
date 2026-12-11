@@ -6,19 +6,19 @@ Use this file to calibrate how strictly to apply the essential and desirable mea
 
 | # | Study | Challenge → solution | Th1 | Th2 | R1 | U1 | S1 | Te1 | Th3 | Th4 | Th5 | R2 | R3 | U2 | S2 | Te2 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | Li X, et al. Estimating and improving fairness with adversarial learning. arXiv:2103.04243, 2021 | Imbalanced/biased data → Adversarially-trained bias-free representations | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | ✓ | ✗ | ✓ | ✗ | ✓ |
-| 2 | Yurt M, et al. mustGAN: multi-stream generative adversarial networks for MR image synthesis. arXiv:1909.11504, 2019 | Dataset shifts → Multi-modal image translation | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | ✓ | ✓ | ✓ | ✓ | ✗ | ✓ | ✗ |
+| 1 | Li X, et al. Estimating and improving fairness with adversarial learning. arXiv 2103.04243, 2021 | Imbalanced/biased data → Adversarially-trained bias-free representations | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | ✓ | ✗ | ✓ | ✗ | ✓ |
+| 2 | Yurt M, et al. mustGAN: multi-stream generative adversarial networks for MR image synthesis. arXiv 1909.11504, 2019 | Dataset shifts → Multi-modal image translation | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | ✓ | ✓ | ✓ | ✓ | ✗ | ✓ | ✗ |
 | 3 | Cohen JP, Luck M, Honari S. Distribution matching losses can hallucinate features in medical image translation. MICCAI 2018 (with the MIDL 2018 abstract "How to cure cancer (in images) with unpaired image translation") | Uncertain synthetic data usability → Feature hallucination evaluation metric | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | ✓ | ✗ | ✓ | ✓ | ✓ | ✗ | ✗ |
 | 4 | Armanious K, et al. MedGAN: medical image translation using GANs. Comput Med Imaging Graph 2020 | Uncurated data → Generative image correction and denoising model | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | ✓ | ✗ | ✗ | ✗ | ✓ | ✓ | ✗ |
-| 5 | Chang Q, et al. Synthetic learning: learn from distributed asynchronized discriminator GAN without sharing medical image data. CVPR 2020; and Multi-modal AsynDGAN, arXiv:2012.08604 | Privacy risks in data sharing → Federated (differentially private) image synthesis | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | ✓ | ✗ | ✓ | ✓ | ✗ | ✓ | ✗ |
+| 5 | Chang Q, et al. Synthetic learning: learn from distributed asynchronized discriminator GAN without sharing medical image data. CVPR 2020; and Multi-modal AsynDGAN, arXiv 2012.08604 | Privacy risks in data sharing → Federated (differentially private) image synthesis | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | ✓ | ✗ | ✓ | ✓ | ✗ | ✓ | ✗ |
 | 6 | Liu S, et al. No surprises: training robust lung nodule detection for low-dose CT scans by augmenting with adversarial attacks. IEEE Trans Med Imaging 2020 | Adversarial attacks and defences → Adversarial example-based augmentation | ✓ | ✗ | ✓ | ✓ | ✓ | ✓ | ✗ | ✓ | ✓ | ✓ | ✗ | ✗ | ✓ | ✗ |
 | 7 | Hu X, et al. Coarse-to-fine adversarial networks and zone-based uncertainty analysis for NK/T-cell lymphoma segmentation in CT/PET images. IEEE J Biomed Health Inform 2020 | Costly human annotation → Uncertainty-aware annotation generation | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | ✗ | ✗ | ✗ | ✓ | ✗ |
 | 8 | Kamnitsas K, et al. Unsupervised domain adaptation in brain lesion segmentation with adversarial networks. IPMI 2017 | Weak domain generalisation → Adversarially-trained cross-domain segmentation | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | ✓ | ✓ | ✓ | ✗ |
 | 9 | Xiao X, et al. Radiomics-guided GAN for segmentation of liver tumor without contrast agents. MICCAI 2019 | Extracted feature variation → Discriminator learning radiomics correlations | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | ✗ | ✗ | ✗ | ✗ | ✗ |
-| 10 | Sarker MMK, et al. MobileGAN: skin lesion segmentation using a lightweight generative adversarial network. arXiv:1907.00856, 2019 | Intra/inter-observer variability → Observer averaging via mask discriminator | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | ✓ | ✗ | ✓ | ✗ | ✗ | ✓ | ✗ |
+| 10 | Sarker MMK, et al. MobileGAN: skin lesion segmentation using a lightweight generative adversarial network. arXiv 1907.00856, 2019 | Intra/inter-observer variability → Observer averaging via mask discriminator | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | ✓ | ✗ | ✓ | ✗ | ✗ | ✓ | ✗ |
 | 11 | Zhao J, et al. Tripartite-GAN: synthesizing liver contrast-enhanced MRI to improve tumor detection. Medical Image Analysis 2020 | Radiologists' high error rate → Detection-improving synthetic data augmentation | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | ✗ | ✗ | ✗ | ✗ |
 | 12 | Kuang Y, et al. Unsupervised multi-discriminator generative adversarial network for lung nodule malignancy classification. IEEE Access 2020 | Intra/inter-tumour heterogeneity → Adversarially-trained anomaly detection | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | ✗ | ✗ | ✗ |
-| 13 | Quiros AC, Murray-Smith R, Yuan K. PathologyGAN: learning deep representations of cancer tissue. arXiv:1907.02644, 2019 | Uncertain tumour profiles → Adversarially-trained representation comparison | ✓ | ✓ | ✓ | ✗ | ✓ | ✓ | ✓ | ✗ | ✓ | ✓ | ✓ | ✗ | ✓ | ✗ |
+| 13 | Quiros AC, Murray-Smith R, Yuan K. PathologyGAN: learning deep representations of cancer tissue. arXiv 1907.02644, 2019 | Uncertain tumour profiles → Adversarially-trained representation comparison | ✓ | ✓ | ✓ | ✗ | ✓ | ✓ | ✓ | ✗ | ✓ | ✓ | ✓ | ✗ | ✓ | ✗ |
 | 14 | Kapil A, et al. Deep semi supervised generative learning for automated tumor proportion scoring on NSCLC tissue needle biopsies. Sci Rep 2018 | Unknown treatment response → Semi-supervised treatment biomarker quantification | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | ✓ | ✗ | ✗ | ✗ | ✗ | ✗ | ✗ |
 | 15 | Kearney V, et al. DoseGAN: a generative adversarial network for synthetic dose prediction using attention-gated discrimination and generation. Sci Rep 2020 | Unknown treatment dose → Synthesis of volumetric dosimetry images | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | ✓ | ✗ | ✗ | ✗ | ✓ | ✗ | ✗ |
 | 16 | Elazab A, et al. GP-GAN: brain tumor growth prediction using stacked 3D generative adversarial networks from longitudinal MR images. Neural Networks 2020 | Uncertain disease progression → Tumour progression image generation | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ | ✗ | ✓ | ✗ |
@@ -36,7 +36,7 @@ Use this file to calibrate how strictly to apply the essential and desirable mea
 | Th1 | Fewer than 30 test patients in total, even with more than 100 test images or a test share above 20%. Patient count matters, even for hard-to-source tasks such as tumour growth prediction. Patients were added up across test sets and folds before applying the threshold. |
 | Th3 | A single static train/test split; no seeds or folds with mean and SD. (Positive example: 2-fold cross-validation with the same folds in every experiment and repeated baseline runs.) |
 | Th1 (positive) | 3D studies were judged by volumes and patients: 41 MRI volumes tested across folds was enough. |
-| R3 (positive) | A paper promising code at a URL was rated positive, presumably because the group's software is public; verify such promises rather than accepting or dismissing them. |
+| R3 (positive) | A paper promising code at a stated location was rated positive, presumably because the group's software is public; verify such promises rather than accepting or dismissing them. |
 | Th5 | Leakage was usually avoided (no patient in both sets), but the test set was split randomly, by plain k-fold, or by a procedure the paper did not describe. |
 | R2 | Evaluation data were private hospital data, or the task was too specific for public datasets. |
 | R3 | No public code repository. |
@@ -47,7 +47,7 @@ Use this file to calibrate how strictly to apply the essential and desirable mea
 
 ## Why the authors decided the close calls
 
-Source: the authors' rating notes for each study, kept as comments in the LaTeX source of arXiv:2107.09543v2. They are not part of the published article; the wording below is a paraphrase.
+Source: the authors' rating notes for each study, kept as comments in the LaTeX source of arXiv 2107.09543v2. They are not part of the published article; the wording below is a paraphrase.
 
 | # | Study | Reasons behind the close calls |
 |---|---|---|
