@@ -1,14 +1,13 @@
 {
   "name": "trustworthy-medical-ai",
   "displayName": "Trustworthy Medical AI: FUTURE-AI and SynTRUST",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Assess, plan and document trustworthy medical AI with two peer-reviewed frameworks: FUTURE-AI, the international consensus guideline for trustworthy and deployable healthcare AI (30 recommendations, research vs deployable expectations, ML-TRL maturity), and SynTRUST, 26 measures for the validation rigour of generative-model, synthetic-data and adversarial-learning studies. Appraise papers, reports and released models, self-assess projects, plan evaluations, draft documentation and code studies for systematic reviews.",
   "author": {
     "name": "Richard Osuala",
     "url": "https://github.com/RichardObi"
   },
   "homepage": "https://github.com/RichardObi/trustworthy-medical-ai-claude-plugin",
-  "repository": "https://github.com/RichardObi/trustworthy-medical-ai-claude-plugin",
   "license": "CC-BY-NC-4.0",
   "keywords": [
     "medical-ai",
