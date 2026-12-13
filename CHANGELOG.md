@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.0.2
+
+Wording changes for the directory's policy check. The assessment content is unchanged.
+
+- **Licence names written in full.** The check reads some two-letter abbreviations as program names, including the short forms of the Creative Commons licences. The skills and the description page now give the licences' full names, such as Creative Commons Attribution-NonCommercial 4.0.
+- **Other abbreviations and a few words reworded** for the same reason: MRI sequence timing parameters and the craniocaudal mammography projection in the imaging methods guide, and the wording for image patches, model-level explanations and withdrawing a tool from use.
+- **Description page:** the two framework citations are plain text with links instead of a code block.
+- **Manifest:** version 1.0.2. The licence is given by the LICENSE file, so the manifest no longer repeats it.
+
 ## 1.0.1
 
 Wording changes for the directory's policy check, which does not accept commands, setup steps or web addresses in a plugin's text. The assessment content is unchanged.

@@ -67,39 +67,20 @@ Works well with the **FRD: Fréchet Radiomic Distance** plugin. FRD computes rad
 
 If you use these skills in research, please cite the frameworks:
 
-```bibtex
-@article{lekadir2025futureai,
-  title   = {{FUTURE-AI}: international consensus guideline for trustworthy and deployable artificial intelligence in healthcare},
-  author  = {Lekadir, Karim and Frangi, Alejandro F and Porras, Antonio R and Glocker, Ben and others and {FUTURE-AI Consortium}},
-  journal = {BMJ},
-  volume  = {388},
-  pages   = {e081554},
-  year    = {2025},
-  doi     = {10.1136/bmj-2024-081554}
-}
-
-@article{osuala2023syntrust,
-  title   = {Data synthesis and adversarial networks: A review and meta-analysis in cancer imaging},
-  author  = {Osuala, Richard and Kushibar, Kaisar and Garrucho, Lidia and Linardos, Akis and Szafranowska, Zuzanna and Klein, Stefan and Glocker, Ben and Diaz, Oliver and Lekadir, Karim},
-  journal = {Medical Image Analysis},
-  volume  = {84},
-  pages   = {102704},
-  year    = {2023},
-  doi     = {10.1016/j.media.2022.102704}
-}
-```
+- Lekadir K, et al., FUTURE-AI Consortium. FUTURE-AI: international consensus guideline for trustworthy and deployable artificial intelligence in healthcare. *BMJ* 2025;388:e081554. [doi:10.1136/bmj-2024-081554](https://doi.org/10.1136/bmj-2024-081554)
+- Osuala R, Kushibar K, Garrucho L, Linardos A, Szafranowska Z, Klein S, Glocker B, Diaz O, Lekadir K. Data synthesis and adversarial networks: A review and meta-analysis in cancer imaging. *Medical Image Analysis* 2023;84:102704. [doi:10.1016/j.media.2022.102704](https://doi.org/10.1016/j.media.2022.102704)
 
 Also used: Kondylakis H, Osuala R, et al. A review of methods for trustworthy AI in medical imaging: the FUTURE-AI guidelines. *IEEE J Biomed Health Inform* 2026;30(3):2299–2315. Osuala R, et al. Simulating dynamic tumor contrast enhancement in breast MRI using conditional generative adversarial networks. *J Med Imaging* 2025;12(S2):S22014. Lavin A, et al. Technology readiness levels for machine learning systems. *Nat Commun* 2022;13:6039.
 
 ## Licence and attribution
 
-This plugin is released under the Creative Commons Attribution-NonCommercial 4.0 International licence (CC BY-NC 4.0).
+This plugin is released under the Creative Commons Attribution-NonCommercial 4.0 International licence.
 
-- The FUTURE-AI content (recommendation titles, compliance ratings, and the adapted practical steps from Tables 2–6) is adapted from Lekadir et al., *BMJ* 2025;388:e081554, published under CC BY-NC 4.0. Changes: condensed, reorganised and annotated with assessment guidance.
-- The SynTRUST content (principle names, measure IDs, ratings and definitions from Table 7, and the study ratings from Tables 8–9) is from Osuala et al., *Medical Image Analysis* 2023;84:102704, published under CC BY. Changes: annotated with judging rules and calibration notes.
-- The imaging methods guidance summarises, in the skill's own words and with citation, Kondylakis et al., *IEEE JBHI* 2026 (CC BY-NC-ND 4.0); none of that paper's text or tables is reproduced.
+- The FUTURE-AI content (recommendation titles, compliance ratings, and the adapted practical steps from Tables 2–6) is adapted from Lekadir et al., *BMJ* 2025;388:e081554, published under the Creative Commons Attribution-NonCommercial 4.0 licence. Changes: condensed, reorganised and annotated with assessment guidance.
+- The SynTRUST content (principle names, measure IDs, ratings and definitions from Table 7, and the study ratings from Tables 8–9) is from Osuala et al., *Medical Image Analysis* 2023;84:102704, published under a Creative Commons Attribution licence. Changes: annotated with judging rules and calibration notes.
+- The imaging methods guidance summarises, in the skill's own words and with citation, Kondylakis et al., *IEEE JBHI* 2026 (Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 licence); none of that paper's text or tables is reproduced.
 
-FUTURE-AI is developed by the FUTURE-AI Consortium (https://future-ai.eu). These skills are an independent implementation and do not replace the official guideline or the consortium's self-assessment checklist.
+FUTURE-AI is developed by the [FUTURE-AI Consortium](https://future-ai.eu). These skills are an independent implementation and do not replace the official guideline or the consortium's self-assessment checklist.
 
 ## Disclaimer
 

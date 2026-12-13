@@ -1,6 +1,6 @@
 # The 26 SynTRUST measures: definitions, judging rules and calibration
 
-Source: Osuala R, Kushibar K, Garrucho L, Linardos A, Szafranowska Z, Klein S, Glocker B, Diaz O, Lekadir K. Data synthesis and adversarial networks: A review and meta-analysis in cancer imaging. *Medical Image Analysis* 2023;84:102704. arXiv 2107.09543. Open access (CC BY).
+Source: Osuala R, Kushibar K, Garrucho L, Linardos A, Szafranowska Z, Klein S, Glocker B, Diaz O, Lekadir K. Data synthesis and adversarial networks: A review and meta-analysis in cancer imaging. *Medical Image Analysis* 2023;84:102704. arXiv 2107.09543. Open access under a Creative Commons Attribution licence.
 
 Principle names, IDs, ratings and definitions are reproduced from the paper's Table 7. Everything under "How to judge", "Calibration" and "Beyond imaging" is this skill's operational guidance: it is grounded in the paper's meta-analysis (section 5.3) and in the authors' per-study rating notes (comments in the arXiv v2 LaTeX source, paraphrased in `calibration-examples.md`) where indicated, and otherwise an interpretation that must not be presented as part of the original framework.
 
@@ -56,7 +56,7 @@ Every Met or Partially met needs a location and short quote or paraphrase as evi
 - **How to judge:** count distinct *patients (cases)* and *images* across **all** held-out data the study's claims are tested on, added up over its test sets and folds. The patient count is the binding criterion: the paper failed studies with more than 100 test images but fewer than 30 patients in total.
   - *Add up across test sets and folds.* The authors rated positive two separate test sets of 18 and 21 subjects (39 in total), and 5-fold cross-validation whose folds of 16–17 patients sum to more than 30. They rated negative three tasks with 8, 4 and unreported test patients, and a study of 18 subjects in total even though every subject was tested by leave-one-out.
   - *Count volumes as cases for 3D data:* 41 MRI volumes of 41 patients tested across folds was positive.
-  - *When patients are not reported* (common for public image-level datasets such as dermoscopy or patch collections), the authors accepted a test split of about 20% of the data with well over 100 images. A share slightly under 20% still passed when the absolute test set was clearly large. The 20% figure never rescues a test set with fewer than 30 known patients.
+  - *When patients are not reported* (common for public image-level datasets such as dermoscopy or collections of image patches), the authors accepted a test split of about 20% of the data with well over 100 images. A share slightly under 20% still passed when the absolute test set was clearly large. The 20% figure never rescues a test set with fewer than 30 known patients.
 - **Calibration:** 3 of 16 studies failed Th1, all because fewer than 30 test patients in total. The 30-case threshold follows the central-limit-theorem rule of thumb. The paper acknowledges this can be hard for pioneering clinical tasks (eg, tumour growth prediction) and still scores it as not met.
 - **Evidence cues:** dataset and split tables, "test set comprised…", per-patient vs per-slice counts.
 

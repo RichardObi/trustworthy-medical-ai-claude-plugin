@@ -7,7 +7,7 @@ description: Assess, plan or document healthcare AI with the FUTURE-AI consensus
 
 FUTURE-AI is the international consensus guideline for trustworthy and deployable AI in healthcare: 117 experts from 50 countries, a 24-month modified Delphi process, 30 recommendations under six principles (Fairness, Universality, Traceability, Usability, Robustness, Explainability) plus General. Each recommendation is rated recommended (+) or highly recommended (++), separately for research or proof-of-concept tools and for deployable tools, and placed in a lifecycle phase (design, development, evaluation, deployment).
 
-Primary source: Lekadir K, et al. *BMJ* 2025;388:e081554 (CC BY-NC 4.0). The BMJ guideline is the assessment instrument, and it applies to **all healthcare AI**: imaging, EHR, signals, genomics, mobile health, language models.
+Primary source: Lekadir K, et al. *BMJ* 2025;388:e081554 (Creative Commons Attribution-NonCommercial 4.0 licence). The BMJ guideline is the assessment instrument, and it applies to **all healthcare AI**: imaging, EHR, signals, genomics, mobile health, language models.
 
 For medical imaging only, a separate FUTURE-AI work stream published **methods** for implementing the recommendations in radiology: Kondylakis H, Osuala R, et al., *IEEE JBHI* 2026;30(3):2299–2315. Use it to suggest *how* to meet a recommendation for an imaging tool. It never adds requirements, and it does not apply to non-imaging tools. The older 54-item imaging checklist (2021) was a precursor that evolved into the BMJ recommendations; do not assess against it.
 
@@ -96,7 +96,7 @@ Judgment rules that keep the assessment honest:
 ## Step 6. Deliver
 
 - Use the matching template in `output-templates.md`. Keep the full 30-row table: partial tables hide gaps.
-- A one-paper appraisal can be answered in the reply. When the output is long or will be kept or shared (a full assessment, a plan, documentation drafts), and the environment offers a document or artifact output, put it there. For batch reviews (mode E), produce a table or spreadsheet with one row per study.
+- A one-paper appraisal can be answered in the reply. When the output is long or will be kept or shared (a full assessment, a plan, documentation drafts), and the environment offers a document or artifact output, use that. For batch reviews (mode E), produce a table or spreadsheet with one row per study.
 - End assessments with the framework citation: Lekadir K, et al. FUTURE-AI: international consensus guideline for trustworthy and deployable artificial intelligence in healthcare. *BMJ* 2025;388:e081554.
 - Include the caveats: reporting is not practice; this is not certification or regulatory advice; the maturity estimate and counts are heuristics.
 

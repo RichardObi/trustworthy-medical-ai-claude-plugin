@@ -7,7 +7,7 @@ description: Assess or design the validation of medical image synthesis and adve
 
 SynTRUST (Synthesis Study Trustworthiness Test) is a meta-analysis framework for judging how rigorously a study validates generative models, synthetic data or adversarial training in medical imaging. It has 26 measures under five principles (**T**horoughness, **R**eproducibility, **U**sefulness, **S**calability, **T**enability), each rated 1 essential, 2 desirable or 3 recommended. It was derived from a review of 164 cancer imaging publications, refined to extend the FUTURE-AI imaging recommendations, and applied to 16 representative studies.
 
-Source: Osuala R, Kushibar K, Garrucho L, Linardos A, Szafranowska Z, Klein S, Glocker B, Diaz O, Lekadir K. *Medical Image Analysis* 2023;84:102704 (open access, CC BY).
+Source: Osuala R, Kushibar K, Garrucho L, Linardos A, Szafranowska Z, Klein S, Glocker B, Diaz O, Lekadir K. *Medical Image Analysis* 2023;84:102704 (open access under a Creative Commons Attribution licence).
 
 The authors present SynTRUST both as a **way to evaluate studies** and as a **guideline for designing new ones**. This skill supports both, and keeps judgments tied to evidence and calibrated to how the authors applied their own framework.
 
@@ -62,7 +62,7 @@ Go in order Th1–Th8, R1–R4, U1–U4, S1–S5, Te1–Te5, using `measures.md`
 - For the recommended measures, judge them just as carefully; the paper did not rate them, so there are no calibration examples. Explain borderline calls.
 - If a study you assess is one of the 16 in `calibration-examples.md`, your binary ratings of the 14 rated measures should match the authors'. Flag any disagreement with its reason.
 - **The 14-measure ✓/✗ summary never uses N/A.** The authors rated every study on all 14, so decide each one with the study-type readings above (Te1, U1, U2). Use Not applicable only for recommended measures, and only in the full table.
-- **Leakage (Th5)** means test patients' data reached the training of the generator or of the downstream model whose results are claimed. Patch-, slice- or image-level splits that put the same patient on both sides are leakage. Comparing generated samples with real images from the training distribution (eg, for FID) is usual practice and not leakage in itself; say which reference set was used.
+- **Leakage (Th5)** means test patients' data reached the training of the generator or of the downstream model whose results are claimed. Splits at the level of image patches, slices or images that place the same patient on both sides are leakage. Comparing generated samples with real images from the training distribution (eg, for FID) is usual practice and not leakage in itself; say which reference set was used.
 
 ## Step 4. Synthesise
 

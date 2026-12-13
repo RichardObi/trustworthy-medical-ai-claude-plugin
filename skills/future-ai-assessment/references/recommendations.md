@@ -1,6 +1,6 @@
 # The 30 FUTURE-AI recommendations: what each asks and what evidence counts
 
-Source: Lekadir K, et al. FUTURE-AI: international consensus guideline for trustworthy and deployable artificial intelligence in healthcare. *BMJ* 2025;388:e081554. Table 2 titles and compliance levels are reproduced; descriptions are condensed and adapted under CC BY-NC 4.0. The BMJ article is the authoritative version. Where the arXiv preprint (2309.12325v3) differs, follow the BMJ version.
+Source: Lekadir K, et al. FUTURE-AI: international consensus guideline for trustworthy and deployable artificial intelligence in healthcare. *BMJ* 2025;388:e081554. Table 2 titles and compliance levels are reproduced; descriptions are condensed and adapted under the Creative Commons Attribution-NonCommercial 4.0 licence. The BMJ article is the authoritative version. Where the arXiv preprint (2309.12325v3) differs, follow the BMJ version.
 
 ## Contents
 
@@ -121,7 +121,7 @@ Principle: document and monitor the tool's whole trajectory, from development an
 
 ### T1 — Implement a risk management process throughout the AI lifecycle (Res +, Dep ++)
 
-- **What it asks:** analyse risks, their likelihood, effects and risk-benefit balance; define, monitor and update mitigations; keep a risk management file. Covers the FUTURE-AI risks (bias, harm, data breach), application-specific risks and operational risks: misuse, use outside the target population, use by unintended users, hardware failure, wrong annotations or inputs, adversarial attacks. Post-deployment mitigations include warnings, shutdown, reprocessing or reacquiring inputs, or reverting to human judgment.
+- **What it asks:** analyse risks, their likelihood, effects and risk-benefit balance; define, monitor and update mitigations; keep a risk management file. Covers the FUTURE-AI risks (bias, harm, data breach), application-specific risks and operational risks: misuse, use outside the target population, use by unintended users, hardware failure, wrong annotations or inputs, adversarial attacks. Post-deployment mitigations include warnings, withdrawing the tool from use, reprocessing or reacquiring inputs, or reverting to human judgment.
 - **Evidence that counts:** a risk analysis or risk management file (eg, aligned with ISO 14971 for devices), a structured list of risks with likelihood, consequence and mitigation, and a monitoring plan.
 - **Do not over-credit:** a limitations paragraph is not a risk management process.
 
@@ -210,7 +210,7 @@ Principle: the tool should provide clinically meaningful information about the l
 
 ### E1 — Define the need and requirements for explainability with end users (Res ++, Dep ++)
 
-- **What it asks:** decide with end users and domain experts *whether* explainability is needed (eg, often not for segmentation, critical for diagnosis) and, if so, its goal (global model behaviour versus local per-decision explanations), the suitable approach and limits to monitor (eg, over-reliance).
+- **What it asks:** decide with end users and domain experts *whether* explainability is needed (eg, often not for segmentation, critical for diagnosis) and, if so, its goal (overall model behaviour versus local per-decision explanations), the suitable approach and limits to monitor (eg, over-reliance).
 - **Evidence that counts:** a reasoned decision about explainability needs, made with users. A documented decision that explanations are *not* needed, with reasons, satisfies E1.
 - **Do not over-credit:** adding Grad-CAM heatmaps without asking whether or why users need them.
 

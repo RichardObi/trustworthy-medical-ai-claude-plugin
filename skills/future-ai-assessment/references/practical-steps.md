@@ -1,6 +1,6 @@
 # FUTURE-AI practical steps by lifecycle phase
 
-Adapted from the BMJ paper's Tables 3–6 ("Practical steps and examples to implement FUTURE-AI recommendations"), Lekadir et al., *BMJ* 2025;388:e081554, CC BY-NC 4.0. Each recommendation is broken into operations, with example approaches after the arrow. Examples are illustrations; the guideline leaves method choice to the development team.
+Adapted from the BMJ paper's Tables 3–6 ("Practical steps and examples to implement FUTURE-AI recommendations"), Lekadir et al., *BMJ* 2025;388:e081554, Creative Commons Attribution-NonCommercial 4.0 licence. Each recommendation is broken into operations, with example approaches after the arrow. Examples are illustrations; the guideline leaves method choice to the development team.
 
 Use this file to: plan a project phase by phase, turn gaps into concrete next actions, write work packages for a proposal, or ask targeted self-assessment questions (turn each operation into "Have you …?").
 
@@ -20,7 +20,7 @@ Starts human-centred and risk-aware: engage stakeholders and analyse clinical, t
 **G1 Engage interdisciplinary stakeholders**
 - Identify all relevant stakeholders → patients, GPs, nurses, ethicists, data managers
 - Provide information on the AI tool and on AI → educational seminars, training materials, recorded talks
-- Set up communication channels → regular meetings, one-to-one interviews, a shared collaboration space
+- Establish communication channels → regular meetings, one-to-one interviews, a shared collaboration space
 - Organise co-creation consensus meetings → eg, one-day workshop with about 15 multidisciplinary stakeholders
 - Gather feedback qualitatively → surveys, focus groups, narrative interviews
 
@@ -86,7 +86,7 @@ Starts human-centred and risk-aware: engage stakeholders and analyse clinical, t
 - Rate consequences → patient harm, discrimination, opacity, loss of autonomy, re-identification
 - Prioritise by likelihood and consequence → eg, bias risk if attributes are excluded vs re-identification risk if they are collected
 - Plan development-time mitigations → data enhancement, augmentation, bias correction, domain adaptation, transfer learning, continuous learning
-- Plan post-deployment mitigations → user warnings, shutdown, reprocessing or reacquisition, alternative procedure or human judgment only
+- Plan post-deployment mitigations → user warnings, withdrawing the tool from use, reprocessing or reacquisition, alternative procedure or human judgment only
 - Monitor risks over time → eg, risk reassessment every six months
 - Keep a risk management file → all risks, likelihood, consequences, mitigations, monitoring strategy
 
