@@ -26,7 +26,7 @@ The authors present SynTRUST both as a **way to evaluate studies** and as a **gu
 
 ## Step 1. Identify the job
 
-| Mode | Typical request | Template in `output-templates.md` |
+| Mode | Typical request | Template in `references/output-templates.md` |
 |---|---|---|
 | A. Appraise a study | "Rate this GAN/diffusion/translation paper with SynTRUST", "how trustworthy is this synthetic data study?" | 1 |
 | B. Design an evaluation | "Plan the evaluation of my synthesis study", "what experiments do reviewers expect?" | 2 |
@@ -36,20 +36,20 @@ The authors present SynTRUST both as a **way to evaluate studies** and as a **gu
 | F. Author self-check | "Check my manuscript before submission" | 6 |
 | G. Explain or teach | "What does Te5 require?" | Plain answer with measure IDs |
 
-Then decide scope with `applications.md`: in original scope (generative models, synthetic data or adversarial training in medical imaging, including translation, augmentation, denoising, domain adaptation, anomaly detection, federated or private synthesis, synthetic-data metrics and progression modelling), or an **adaptation** (other health data types, simulation). For adaptations, say so in the output and use the adapted readings. If synthesis is only incidental to the study, say most measures do not apply and assess only what is relevant.
+Then decide scope with `references/applications.md`: in original scope (generative models, synthetic data or adversarial training in medical imaging, including translation, augmentation, denoising, domain adaptation, anomaly detection, federated or private synthesis, synthetic-data metrics and progression modelling), or an **adaptation** (other health data types, simulation). For adaptations, say so in the output and use the adapted readings. If synthesis is only incidental to the study, say most measures do not apply and assess only what is relevant.
 
 ## Step 2. Gather the evidence
 
 - Read the whole study: methods, data and split descriptions, results tables, supplements, data and code availability statements and the limitations section. Evidence for Th1, Th3, Th5 and R2–R4 is often in tables, footnotes or the supplement.
-- For availability (R2–R4) and for releases (mode C), follow `checking-sources.md`.
+- For availability (R2–R4) and for releases (mode C), follow `references/checking-sources.md`.
 - Record the location of each piece of evidence as you go.
 
 ## Step 3. Judge all 26 measures
 
-Go in order Th1–Th8, R1–R4, U1–U4, S1–S5, Te1–Te5, using `measures.md`:
+Go in order Th1–Th8, R1–R4, U1–U4, S1–S5, Te1–Te5, using `references/measures.md`:
 
-- **Status**: Met · Partially met · Not met · Not reported · Not applicable (with a reason). Every Met or Partially met needs a location in the source (section, table, figure or page) and a short quote or paraphrase. This includes availability measures (R2–R4), as `checking-sources.md` describes. If you cannot point to evidence, the status is Not reported.
-- **Calibrate to the authors' strictness**, from `calibration-examples.md`:
+- **Status**: Met · Partially met · Not met · Not reported · Not applicable (with a reason). Every Met or Partially met needs a location in the source (section, table, figure or page) and a short quote or paraphrase. This includes availability measures (R2–R4), as `references/checking-sources.md` describes. If you cannot point to evidence, the status is Not reported.
+- **Calibrate to the authors' strictness**, from `references/calibration-examples.md`:
   - Th1 hinges on at least 30 test *patients* in total, added up across all test sets and folds (two test sets of 18 and 21 pass); many images from few patients fails. For 3D data, count volumes as cases. When a public image-level dataset gives no patient counts, a test split of about 20% with well over 100 images passes.
   - Th2 counts metric families: sensitivities at several operating points plus their average are one metric.
   - Th3 fails with a single static split; it needs mean and spread over repeated runs or folds (indicatively 3 or more seeds or 5-fold cross-validation; the authors also accepted 2-fold cross-validation with repeated runs).
@@ -62,27 +62,27 @@ Go in order Th1–Th8, R1–R4, U1–U4, S1–S5, Te1–Te5, using `measures.md`
 - **Interpret Te1 by study type**: conditional generation (conditions present in outputs), unconditional generation (outputs belong to the intended class or domain), adversarial training (the property the adversary enforces is verified). State which reading you used.
 - When the abstract and methods disagree, trust the methods and note it.
 - For the recommended measures, judge them just as carefully; the paper did not rate them, so there are no calibration examples. Explain borderline calls.
-- If a study you assess is one of the 16 in `calibration-examples.md`, your binary ratings of the 14 rated measures should match the authors'. Flag any disagreement with its reason.
+- If a study you assess is one of the 16 in `references/calibration-examples.md`, your binary ratings of the 14 rated measures should match the authors'. Flag any disagreement with its reason.
 - **The 14-measure ✓/✗ summary never uses N/A.** The authors rated every study on all 14, so decide each one with the study-type readings above (Te1, U1, U2). Use Not applicable only for recommended measures, and only in the full table.
 - **Leakage (Th5)** means test patients' data reached the training of the generator or of the downstream model whose results are claimed. Splits at the level of image patches, slices or images that place the same patient on both sides are leakage. Comparing generated samples with real images from the training distribution (eg, for FID) is usual practice and not leakage in itself; say which reference set was used.
 
 ## Step 4. Synthesise
 
 - Counts by tier: Essential x/6, Desirable y/8, Recommended z/12 met (partials and not-applicable reported separately). This is a summary; SynTRUST defines no weighted score.
-- For studies that produce synthetic data, a one-line profile per dimension (fidelity, diversity, condition adherence, utility, privacy, fairness), from `synthetic-data-evaluation.md`.
+- For studies that produce synthetic data, a one-line profile per dimension (fidelity, diversity, condition adherence, utility, privacy, fairness), from `references/synthetic-data-evaluation.md`.
 - **Implications for the claims**: which conclusions are well supported, which are fragile and why. This is the most useful part for readers; name the measure IDs behind every point.
-- Concrete fixes, essential and desirable first, using the metric families and designs in `synthetic-data-evaluation.md`.
+- Concrete fixes, essential and desirable first, using the metric families and designs in `references/synthetic-data-evaluation.md`.
 
 ## Step 5. Deliver
 
-- Use the matching template in `output-templates.md`; keep the full 26-row table for assessments.
+- Use the matching template in `references/output-templates.md`; keep the full 26-row table for assessments.
 - A single appraisal can go in the reply. Longer or shareable outputs (full reports, evaluation plans) go into a document when the environment offers one. Batch ratings go into a table with one row per study.
 - Cite the framework at the end: Osuala R, et al. Data synthesis and adversarial networks: A review and meta-analysis in cancer imaging. *Medical Image Analysis* 2023;84:102704.
 - Add the caveats: reporting is not practice; tier counts are not an official score; adapted readings are labelled as adaptations.
 
 ## Batch work (meta-analyses)
 
-Follow `batch-work.md`.
+Follow `references/batch-work.md`.
 
 ## When the user is not available to answer
 
@@ -97,4 +97,4 @@ Assume the full 26-measure appraisal for a single study, or the 14-measure paper
 
 ## Companion tools
 
-When the method feeds a clinical AI tool, or distances between real and synthetic sets are wanted, see `companion-tools.md`.
+When the method feeds a clinical AI tool, or distances between real and synthetic sets are wanted, see `references/companion-tools.md`.

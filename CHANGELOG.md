@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.5
+
+File paths for the directory's policy check. The assessment content and behaviour are unchanged.
+
+- **Skill files name their reference files by full path** (`references/…`), so every file name resolves from the skill file's own folder. Short names that pointed nowhere from there were read as broken links.
+- **Manifest:** version 1.0.5.
+
 ## 1.0.4
 
 Reorganisation for the directory's policy check, which still flagged the two skill files in 1.0.3. The assessment content and behaviour are unchanged.

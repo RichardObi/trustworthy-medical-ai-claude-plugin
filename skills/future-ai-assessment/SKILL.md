@@ -31,7 +31,7 @@ This skill turns the guideline into evidence-based assessments, plans and docume
 
 Pick the mode from the request; if it is ambiguous and the user is present, ask one short question.
 
-| Mode | Typical request | Template in `output-templates.md` |
+| Mode | Typical request | Template in `references/output-templates.md` |
 |---|---|---|
 | A. Appraise a publication | "Assess this paper / preprint / thesis chapter / technical report against FUTURE-AI" | 1 |
 | B. Audit a released model or product | "Is this model on Hugging Face / this vendor tool / this FDA-cleared product trustworthy?" | 2 |
@@ -48,7 +48,7 @@ Several modes combine naturally: an appraisal (A) often ends with an action plan
 ## Step 2. Gather the evidence properly
 
 - **Read the whole source**, not just the abstract: methods, results, discussion and limitations, data and code availability, ethics, funding and conflicts, supplementary material and appendices. Many items (eg, G1, G6, T1) are only visible in back matter or supplements. For a long document, search all of it with whatever document-reading tools are available.
-- **For a released model or product**, follow `checking-sources.md`.
+- **For a released model or product**, follow `references/checking-sources.md`.
 - **For the user's own project**, ask rather than assume; request the documents that exist (protocol, data management plan, risk file, evaluation plan).
 - **Record where each piece of evidence came from** (section, page, table, or source page), as you go.
 - If the user shares patient-level data, you do not need it for this assessment. Work from documents and descriptions.
@@ -56,7 +56,7 @@ Several modes combine naturally: an appraisal (A) often ends with an action plan
 ## Step 3. Establish intended use and maturity
 
 1. Write down the tool's task, inputs, outputs, intended users, intended setting and population. Missing answers are themselves findings (Us1, Un1).
-2. Estimate the ML-TRL with `maturity-levels.md`, or use the stage the user states. Give the evidence for the estimate.
+2. Estimate the ML-TRL with `references/maturity-levels.md`, or use the stage the user states. Give the evidence for the estimate.
 3. Choose the compliance column: **Research** for ML-TRL 1–4 (13 items are ++), **Deployable** for ML-TRL 5–9 (26 items are ++). At ML-TRL 0, assess only design-phase items, as plans.
 4. For **method or component papers** (a new architecture, a synthesis model, a metric, a foundation model), assess against the clinical use the authors claim or imply, and say so. Most such papers are ML-TRL 1–4, so deployment items are "Not expected yet"; the useful findings are usually in F1, Un1, Un3, R1–R3, E1, G3 and G4.
 5. Note the **audience** for the output and adjust emphasis. FUTURE-AI names many stakeholder groups: developers and researchers (gap lists and next experiments), evaluators and clinical trialists (evidence quality), health organisations and IT managers (deployment readiness, T3–T6, Un4), regulators and legal experts (T1, T2, G5, traceability), journals and conferences (reporting, T2), funders (plans and deliverables), ethicists and social scientists (F, G6, G7), patients and citizens (plain-language leaflet), educators (teaching).
@@ -70,20 +70,20 @@ Go through all 30 in order (F1–F3, Un1–Un4, T1–T6, Us1–Us5, R1–R3, E1�
   - *Partially addressed*: some operations are done, others missing (name them).
   - *Not addressed*: the source shows it was not done (eg, internal validation only, stated as such).
   - *Not reported*: nothing in the source either way. For papers this is common; it is not proof the work was not done.
-  - *Not expected yet*: a + item from a later phase for a research tool (see `maturity-levels.md` §4).
+  - *Not expected yet*: a + item from a later phase for a research tool (see `references/maturity-levels.md` §4).
   - *Not applicable*: with a reason (eg, E2 when E1 established explanations are not needed).
   - *Cannot assess from this source*: the source type cannot show it (eg, internal governance for a public model card).
 - **Evidence**: location plus a short quote (one line) or a precise paraphrase. Every "Addressed" or "Partially addressed" needs evidence; if you cannot point to it, the status is "Not reported".
-- **Gap and fix**: for unmet items, one concrete action drawn from `practical-steps.md`, sized to the tool's stage.
+- **Gap and fix**: for unmet items, one concrete action drawn from `references/practical-steps.md`, sized to the tool's stage.
 
 Judgment rules that keep the assessment honest:
 
 - Judge the *intent* of the recommendation, not keywords. FUTURE-AI deliberately avoids prescribing methods; any suitable method counts.
 - The first item of each principle (F1, Un1, T1, Us1, R1, E1) asks the team to define what matters for *their* use case. Check later items against what was defined there.
-- Look out for the traps listed under "Do not over-credit" in `recommendations.md`. The most common ones: a random split of a multi-centre dataset is not external validation (Un3), and nor is a temporal hold-out from the same sites (say "internal temporal validation" explicitly); AUC or Dice is not clinical utility (Us5); a limitations paragraph is not risk management (T1); saliency maps are not an explainability evaluation (E2); "code available on request" is not public; ethics approval is not an application-specific ethics analysis (G6).
+- Look out for the traps listed under "Do not over-credit" in `references/recommendations.md`. The most common ones: a random split of a multi-centre dataset is not external validation (Un3), and nor is a temporal hold-out from the same sites (say "internal temporal validation" explicitly); AUC or Dice is not clinical utility (Us5); a limitations paragraph is not risk management (T1); saliency maps are not an explainability evaluation (E2); "code available on request" is not public; ethics approval is not an application-specific ethics analysis (G6).
 - Do not penalise a research paper for deployment items (Un4, T3–T6, Us3, G5) rated + for research; label them "Not expected yet" and list what they will need later.
 - If evidence conflicts (eg, the abstract claims external validation and the methods describe a random split), believe the methods and note the discrepancy.
-- For imaging tools, use `imaging-methods.md` to recognise imaging-specific evidence (eg, test-retest analysis for R3, BI-RADS labelling for Un2) and to suggest concrete fixes, citing Kondylakis et al. For non-imaging tools, do not import imaging methods; take fixes from `practical-steps.md` and domain standards instead.
+- For imaging tools, use `references/imaging-methods.md` to recognise imaging-specific evidence (eg, test-retest analysis for R3, BI-RADS labelling for Un2) and to suggest concrete fixes, citing Kondylakis et al. For non-imaging tools, do not import imaging methods; take fixes from `references/practical-steps.md` and domain standards instead.
 
 ## Step 5. Synthesise
 
@@ -98,14 +98,14 @@ Judgment rules that keep the assessment honest:
 
 ## Step 6. Deliver
 
-- Use the matching template in `output-templates.md`. Keep the full 30-row table: partial tables hide gaps.
+- Use the matching template in `references/output-templates.md`. Keep the full 30-row table: partial tables hide gaps.
 - A one-paper appraisal can be answered in the reply. When the output is long or will be kept or shared (a full assessment, a plan, documentation drafts), and the environment offers a document output, use that. For batch reviews (mode E), produce a table with one row per study.
 - End assessments with the framework citation: Lekadir K, et al. FUTURE-AI: international consensus guideline for trustworthy and deployable artificial intelligence in healthcare. *BMJ* 2025;388:e081554.
 - Include the caveats: reporting is not practice; this is not certification or regulatory advice; the maturity estimate and counts are heuristics.
 
 ## Batch work (systematic reviews, portfolios)
 
-Follow `batch-work.md`.
+Follow `references/batch-work.md`.
 
 ## When the user is not available to answer
 
@@ -120,4 +120,4 @@ Take the most reasonable reading (eg, appraise a paper with the Research column 
 
 ## Companion tools
 
-When the work involves synthetic data or generative models, or dataset shift needs measuring, see `companion-tools.md`.
+When the work involves synthetic data or generative models, or dataset shift needs measuring, see `references/companion-tools.md`.
