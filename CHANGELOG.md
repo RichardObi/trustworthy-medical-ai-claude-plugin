@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.0.6
+
+First update after publication, from a test run on new papers and a released model.
+
+- **Released versions:** when auditing a released model or synthetic dataset, both skills now check that the release is the version the paper evaluated, and say so when it is not. Results about a different version count as partial evidence only.
+- **Error bars:** SynTRUST Th3 now says that error bars of unstated meaning (runs, folds or test cases) are Partially met at most.
+- **Triggering:** the FUTURE-AI skill's general phrases ("trustworthy AI", "responsible AI", "deployment readiness") now apply to health and medical tools only.
+- **Listing:** a shorter description, so the directory shows it in full; the description page links to the listings of this plugin and of FRD.
+- **Manifest:** version 1.0.6.
+
 ## 1.0.5
 
 File paths for the directory's policy check. The assessment content and behaviour are unchanged.

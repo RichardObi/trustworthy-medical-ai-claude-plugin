@@ -68,7 +68,7 @@ Every Met or Partially met needs a location and short quote or paraphrase as evi
 
 ### Th3 — Multiple result validation runs (Desirable)
 **Definition:** Mean and variance over multiple runs to be reported for all metrics (eg, >=3 random seeds, or >=5-fold cross-validation).
-- **How to judge:** mean and spread (SD, CI) across repeated runs or folds for the reported metrics. The numbers in the definition are indicative ("eg"): the authors rated positive a study using 2-fold cross-validation with fixed folds across all experiments and repeated baseline runs. What clearly fails is a single static train/test split with no repetition, even with a large test set. Spread across *images* within one run is not spread across runs.
+- **How to judge:** mean and spread (SD, CI) across repeated runs or folds for the reported metrics. The numbers in the definition are indicative ("eg"): the authors rated positive a study using 2-fold cross-validation with fixed folds across all experiments and repeated baseline runs. What clearly fails is a single static train/test split with no repetition, even with a large test set. Spread across *images* within one run is not spread across runs. Error bars whose meaning the paper does not state (runs, folds or test cases) are Partially met at most; say what needs clarifying.
 - **Calibration:** 8 of 16 failed, mostly because of a single static split.
 
 ### Th4 — Fair baseline comparison (Desirable)
