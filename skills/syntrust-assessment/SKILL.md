@@ -20,6 +20,9 @@ The authors present SynTRUST both as a **way to evaluate studies** and as a **gu
 | `references/synthetic-data-evaluation.md` | Designing an evaluation, recommending fixes, or judging whether metrics are adequate (fidelity, diversity, condition adherence, utility, privacy, fairness) |
 | `references/applications.md` | Deciding whether a study is in scope; adapting to non-imaging data (tabular, signals, text, simulation); who uses SynTRUST for what |
 | `references/output-templates.md` | Before writing any output |
+| `references/checking-sources.md` | Judging availability (R2–R4), or mode C |
+| `references/batch-work.md` | Mode D, or any set of studies rated together |
+| `references/companion-tools.md` | The method feeds a clinical AI tool, or distances between real and synthetic sets are wanted |
 
 ## Step 1. Identify the job
 
@@ -38,15 +41,14 @@ Then decide scope with `applications.md`: in original scope (generative models, 
 ## Step 2. Gather the evidence
 
 - Read the whole study: methods, data and split descriptions, results tables, supplements, data and code availability statements and the limitations section. Evidence for Th1, Th3, Th5 and R2–R4 is often in tables, footnotes or the supplement.
-- Check availability claims when you can (repository exists and contains the method; weights are publicly available; the dataset is public). If you cannot check, report what the paper states and mark it as unverified.
-- For releases (mode C), read the model card or repository documentation, licence, training data description and any associated paper.
+- For availability (R2–R4) and for releases (mode C), follow `checking-sources.md`.
 - Record the location of each piece of evidence as you go.
 
 ## Step 3. Judge all 26 measures
 
 Go in order Th1–Th8, R1–R4, U1–U4, S1–S5, Te1–Te5, using `measures.md`:
 
-- **Status**: Met · Partially met · Not met · Not reported · Not applicable (with a reason). Every Met or Partially met needs a location in the source (section, table, figure or page) and a short quote or paraphrase. This includes availability measures (R2–R4): cite where the paper names the dataset, code or weights, and then the location you checked. If the paper does not mention a resource that you verified is public, cite where you verified it and say that the paper does not point to it. If you cannot point to evidence, the status is Not reported.
+- **Status**: Met · Partially met · Not met · Not reported · Not applicable (with a reason). Every Met or Partially met needs a location in the source (section, table, figure or page) and a short quote or paraphrase. This includes availability measures (R2–R4), as `checking-sources.md` describes. If you cannot point to evidence, the status is Not reported.
 - **Calibrate to the authors' strictness**, from `calibration-examples.md`:
   - Th1 hinges on at least 30 test *patients* in total, added up across all test sets and folds (two test sets of 18 and 21 pass); many images from few patients fails. For 3D data, count volumes as cases. When a public image-level dataset gives no patient counts, a test split of about 20% with well over 100 images passes.
   - Th2 counts metric families: sensitivities at several operating points plus their average are one metric.
@@ -68,7 +70,7 @@ Go in order Th1–Th8, R1–R4, U1–U4, S1–S5, Te1–Te5, using `measures.md`
 
 - Counts by tier: Essential x/6, Desirable y/8, Recommended z/12 met (partials and not-applicable reported separately). This is a summary; SynTRUST defines no weighted score.
 - For studies that produce synthetic data, a one-line profile per dimension (fidelity, diversity, condition adherence, utility, privacy, fairness), from `synthetic-data-evaluation.md`.
-- **Implications for the claims**: which conclusions are well supported, which are fragile and why. This is the most useful part for readers; tie every point to measure IDs.
+- **Implications for the claims**: which conclusions are well supported, which are fragile and why. This is the most useful part for readers; name the measure IDs behind every point.
 - Concrete fixes, essential and desirable first, using the metric families and designs in `synthetic-data-evaluation.md`.
 
 ## Step 5. Deliver
@@ -80,10 +82,7 @@ Go in order Th1–Th8, R1–R4, U1–U4, S1–S5, Te1–Te5, using `measures.md`
 
 ## Batch work (meta-analyses)
 
-- Fix the codebook first (status definitions, Te1 reading per study type, adapted readings if any). Calibrate on two or three of the 16 rated studies before rating new ones.
-- Rate one study at a time with the same steps and keep evidence per measure.
-- For dozens of studies, if a tool for reading many documents at once is available, use it and include this skill's measure definitions and calibration notes in its instructions. Otherwise process in batches and save as you go.
-- Report per-measure frequencies (denominator excludes Not applicable) and the paper-comparable binary for the 14 essential and desirable measures, so results can be compared with the original meta-analysis. Suggest double rating a sample with Cohen's kappa.
+Follow `batch-work.md`.
 
 ## When the user is not available to answer
 
@@ -98,5 +97,4 @@ Assume the full 26-measure appraisal for a single study, or the 14-measure paper
 
 ## Companion tools
 
-- **FUTURE-AI** (`future-ai-assessment` skill in this plugin): when the synthesis or adversarial method feeds a clinical AI tool, assess the tool's lifecycle trustworthiness with FUTURE-AI as well. SynTRUST extends the FUTURE-AI imaging recommendations for synthesis studies.
-- **FRD** (Fréchet Radiomic Distance plugin, if the user has it): compute radiomics-based distances between real and synthetic sets, rank the features that differ most, and flag out-of-domain synthetic images. Useful for Th2, U2 (correlate with downstream metrics), U4 and S3.
+When the method feeds a clinical AI tool, or distances between real and synthetic sets are wanted, see `companion-tools.md`.

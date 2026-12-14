@@ -46,6 +46,9 @@ skills/
     references/imaging-methods.md     imaging-specific methods (Kondylakis et al., JBHI 2026), EU AI Act crosswalk
     references/output-templates.md    appraisal, audit, self-assessment, plan, review, procurement, documentation
     references/related-frameworks.md  reporting guidelines, regulation, SynTRUST crosswalk
+    references/checking-sources.md    evidence for released models and products
+    references/batch-work.md          systematic reviews and portfolios
+    references/companion-tools.md     SynTRUST and FRD
   syntrust-assessment/
     SKILL.md
     references/measures.md                  26 measures, definitions, judging rules
@@ -53,6 +56,9 @@ skills/
     references/synthetic-data-evaluation.md fidelity, diversity, condition adherence, utility, privacy, fairness
     references/applications.md              scope, users, adaptation beyond imaging
     references/output-templates.md          appraisal, design plan, audit, meta-analysis, review, self-check
+    references/checking-sources.md          availability checks and releases
+    references/batch-work.md                meta-analyses
+    references/companion-tools.md           FUTURE-AI and FRD
 ```
 
 The plugin contains only instructions (Markdown) and a manifest (JSON). It has no server, runs no code of its own and collects no data. Claude reads the documents you give it, or public pages you point it to, with its usual tools. You do not need to share patient data for any of these tasks.

@@ -23,6 +23,9 @@ This skill turns the guideline into evidence-based assessments, plans and docume
 | `references/output-templates.md` | Before writing any output |
 | `references/imaging-methods.md` | Only when the tool processes medical images: imaging methods per recommendation (Kondylakis et al.), EU AI Act crosswalk, imaging regulations and standards, roadmap prioritisation, trade-offs between principles |
 | `references/related-frameworks.md` | The user mentions reporting guidelines, regulation (EU AI Act, MDR, FDA), other frameworks, or synthetic data or adversarial methods |
+| `references/checking-sources.md` | Mode B: gathering evidence for a released model or product |
+| `references/batch-work.md` | Mode E, or any set of assessments coded together |
+| `references/companion-tools.md` | The work involves synthetic data or generative models, or dataset shift needs measuring |
 
 ## Step 1. Identify the job
 
@@ -45,7 +48,7 @@ Several modes combine naturally: an appraisal (A) often ends with an action plan
 ## Step 2. Gather the evidence properly
 
 - **Read the whole source**, not just the abstract: methods, results, discussion and limitations, data and code availability, ethics, funding and conflicts, supplementary material and appendices. Many items (eg, G1, G6, T1) are only visible in back matter or supplements. For a long document, search all of it with whatever document-reading tools are available.
-- **For a released model**, read the model card or repository documentation, licence, intended-use statement, training and evaluation data descriptions, release notes, reported issues on known failures, and any associated paper or regulatory summary (eg, FDA 510(k) or De Novo summary, instructions for use). If the user points only to the model's page, read it and follow its references to the paper and documentation.
+- **For a released model or product**, follow `checking-sources.md`.
 - **For the user's own project**, ask rather than assume; request the documents that exist (protocol, data management plan, risk file, evaluation plan).
 - **Record where each piece of evidence came from** (section, page, table, or source page), as you go.
 - If the user shares patient-level data, you do not need it for this assessment. Work from documents and descriptions.
@@ -77,7 +80,7 @@ Judgment rules that keep the assessment honest:
 
 - Judge the *intent* of the recommendation, not keywords. FUTURE-AI deliberately avoids prescribing methods; any suitable method counts.
 - The first item of each principle (F1, Un1, T1, Us1, R1, E1) asks the team to define what matters for *their* use case. Check later items against what was defined there.
-- Watch the traps listed under "Do not over-credit" in `recommendations.md`. The most common ones: a random split of a multi-centre dataset is not external validation (Un3), and nor is a temporal hold-out from the same sites (say "internal temporal validation" explicitly); AUC or Dice is not clinical utility (Us5); a limitations paragraph is not risk management (T1); saliency maps are not an explainability evaluation (E2); "code available on request" is not public; ethics approval is not an application-specific ethics analysis (G6).
+- Look out for the traps listed under "Do not over-credit" in `recommendations.md`. The most common ones: a random split of a multi-centre dataset is not external validation (Un3), and nor is a temporal hold-out from the same sites (say "internal temporal validation" explicitly); AUC or Dice is not clinical utility (Us5); a limitations paragraph is not risk management (T1); saliency maps are not an explainability evaluation (E2); "code available on request" is not public; ethics approval is not an application-specific ethics analysis (G6).
 - Do not penalise a research paper for deployment items (Un4, T3–T6, Us3, G5) rated + for research; label them "Not expected yet" and list what they will need later.
 - If evidence conflicts (eg, the abstract claims external validation and the methods describe a random split), believe the methods and note the discrepancy.
 - For imaging tools, use `imaging-methods.md` to recognise imaging-specific evidence (eg, test-retest analysis for R3, BI-RADS labelling for Un2) and to suggest concrete fixes, citing Kondylakis et al. For non-imaging tools, do not import imaging methods; take fixes from `practical-steps.md` and domain standards instead.
@@ -102,10 +105,7 @@ Judgment rules that keep the assessment honest:
 
 ## Batch work (systematic reviews, portfolios)
 
-- Fix the codebook (status definitions, ML-TRL rules, any principle-level rule) before the first paper, and do not change it mid-way. If it must change, re-code earlier papers.
-- Process papers one at a time with the same steps and keep per-item evidence, so another reviewer can audit each code.
-- For many papers (dozens or more), if a tool for reading many documents at once is available, use it and include this skill's codebook in its instructions. Otherwise work in batches and save results as you go.
-- Report per-recommendation and per-principle frequencies with denominators excluding "Not applicable", and suggest double coding of a sample with agreement statistics.
+Follow `batch-work.md`.
 
 ## When the user is not available to answer
 
@@ -120,5 +120,4 @@ Take the most reasonable reading (eg, appraise a paper with the Research column 
 
 ## Companion tools
 
-- **SynTRUST** (`syntrust-assessment` skill in this plugin): when the work proposes or relies on generative models, synthetic data, image translation or adversarial training, assess the validation rigour of those components with SynTRUST as well. `related-frameworks.md` maps SynTRUST measures to FUTURE-AI items.
-- **FRD** (Fréchet Radiomic Distance plugin, if the user has it): to quantify dataset shift between sites or scanners (supports Un3, R1, R3), check synthetic data against real data, or flag out-of-domain inputs (T3).
+When the work involves synthetic data or generative models, or dataset shift needs measuring, see `companion-tools.md`.

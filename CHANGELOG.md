@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.0.4
+
+Reorganisation for the directory's policy check, which still flagged the two skill files in 1.0.3. The assessment content and behaviour are unchanged.
+
+- **Three passages moved out of each skill file into their own reference files,** each listed in the skill's reference table: evidence from released models and availability checks (`checking-sources.md`), batch work (`batch-work.md`) and companion tools (`companion-tools.md`). The skill files now point to them.
+- Two more words that are also program names reworded ("watch", "tie").
+- **Manifest:** version 1.0.4.
+
 ## 1.0.3
 
 Wording changes for the directory's policy check, which flagged only the two skill files in 1.0.2. The assessment content is unchanged.
