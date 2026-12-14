@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.11
+
+1.0.10 was still refused for a new web address. The check compares each file with its live version, and the description page's file list named the reference files outside a code block for the first time. They are now listed without their file extension. Carries all changes of 1.0.6 to 1.0.10.
+
+- **Manifest:** version 1.0.11.
+
 ## 1.0.10
 
 1.0.9 was still refused for a new web address. The check ignores code blocks, so three file names that 1.0.5 had only inside code blocks counted as new addresses once the blocks were removed (a name ending in .md reads like a domain). The description page and the SynTRUST templates now describe those files in words. Carries all changes of 1.0.6 to 1.0.9.
