@@ -39,7 +39,7 @@ Two skills that let Claude assess, plan and document medical AI work against two
 Each skill sits in its own folder under `skills/`:
 
 - **future-ai-assessment**
-  - `SKILL.md`: the skill's instructions
+  - the skill's main instructions
   - `references/recommendations.md`: 30 recommendations, +/++ table, evidence rules, traps
   - `references/maturity-levels.md`: ML-TRL 0–9, research vs deployable, maturity summary
   - `references/practical-steps.md`: BMJ Tables 3–6: operations and examples by phase
@@ -50,7 +50,7 @@ Each skill sits in its own folder under `skills/`:
   - `references/batch-work.md`: systematic reviews and portfolios
   - `references/companion-tools.md`: SynTRUST and FRD
 - **syntrust-assessment**
-  - `SKILL.md`: the skill's instructions
+  - the skill's main instructions
   - `references/measures.md`: 26 measures, definitions, judging rules
   - `references/calibration-examples.md`: the authors' ratings of 16 studies
   - `references/synthetic-data-evaluation.md`: fidelity, diversity, condition adherence, utility, privacy, fairness

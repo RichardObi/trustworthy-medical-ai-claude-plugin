@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.10
+
+1.0.9 was still refused for a new web address. The check ignores code blocks, so three file names that 1.0.5 had only inside code blocks counted as new addresses once the blocks were removed (a name ending in .md reads like a domain). The description page and the SynTRUST templates now describe those files in words. Carries all changes of 1.0.6 to 1.0.9.
+
+- **Manifest:** version 1.0.10.
+
 ## 1.0.9
 
 1.0.8 was still refused for a new web address. Once the templates were no longer code blocks, their placeholders in angle brackets (such as a single-letter one that reads as a link tag) became ordinary text. Placeholders are now written in square brackets. Carries all changes of 1.0.6 to 1.0.8.

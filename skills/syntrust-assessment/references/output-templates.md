@@ -19,7 +19,7 @@ Each template below is shown as a quoted block (lines starting with ">"). Reprod
 >
 > Source assessed: [citation; version; sections, supplements, code and data links checked]
 > Study type: [generative model | synthetic data | adversarial training | metric | other] — [task, modality, anatomy]
-> Scope note: [in original scope | adapted to DATA TYPE (adapted readings per applications.md)]
+> Scope note: [in original scope | adapted to DATA TYPE (adapted readings from the applications reference)]
 > Assessed by: Claude using the syntrust-assessment skill, [date]. Evidence-based reading of the source only.
 >
 > ## Summary
@@ -56,7 +56,7 @@ Each template below is shown as a quoted block (lines starting with ">"). Reprod
 > Priorities: tier every planned experiment as must (essential measures), should (desirable) or could (recommended), and give an execution order.
 > Anticipated reviewer objections and controls: eg, identity or input-copy baseline and an autoencoder reconstruction ceiling for translation; checks that the chosen metrics respond to known degradations; negative controls (normal or benign cases, other datasets); a reader-study arm with real images, synthetic images and inputs only.
 > Data splits: patient-level; test-set construction strategy (Th5); external or per-centre sets (S3); size the locked test set with a power or precision calculation for the main comparison (Th1's 30 patients is a floor, not a target)
-> Metrics: fidelity, diversity, condition adherence, utility, privacy, fairness (synthetic-data-evaluation.md)
+> Metrics: fidelity, diversity, condition adherence, utility, privacy, fairness (see the synthetic data evaluation reference)
 > Statistics: seeds/folds (Th3), tests or CIs (Th6)
 > Releases: data, code, weights (R2–R4), with licences
 > Risks and fallbacks: what to do if a measure cannot be met, and how to report it
