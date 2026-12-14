@@ -36,30 +36,29 @@ Two skills that let Claude assess, plan and document medical AI work against two
 
 ## What's in the plugin
 
-```
-skills/
-  future-ai-assessment/
-    SKILL.md
-    references/recommendations.md     30 recommendations, +/++ table, evidence rules, traps
-    references/maturity-levels.md     ML-TRL 0–9, research vs deployable, maturity summary
-    references/practical-steps.md     BMJ Tables 3–6: operations and examples by phase
-    references/imaging-methods.md     imaging-specific methods (Kondylakis et al., JBHI 2026), EU AI Act crosswalk
-    references/output-templates.md    appraisal, audit, self-assessment, plan, review, procurement, documentation
-    references/related-frameworks.md  reporting guidelines, regulation, SynTRUST crosswalk
-    references/checking-sources.md    evidence for released models and products
-    references/batch-work.md          systematic reviews and portfolios
-    references/companion-tools.md     SynTRUST and FRD
-  syntrust-assessment/
-    SKILL.md
-    references/measures.md                  26 measures, definitions, judging rules
-    references/calibration-examples.md      the authors' ratings of 16 studies
-    references/synthetic-data-evaluation.md fidelity, diversity, condition adherence, utility, privacy, fairness
-    references/applications.md              scope, users, adaptation beyond imaging
-    references/output-templates.md          appraisal, design plan, audit, meta-analysis, review, self-check
-    references/checking-sources.md          availability checks and releases
-    references/batch-work.md                meta-analyses
-    references/companion-tools.md           FUTURE-AI and FRD
-```
+Each skill sits in its own folder under `skills/`:
+
+- **future-ai-assessment**
+  - `SKILL.md`: the skill's instructions
+  - `references/recommendations.md`: 30 recommendations, +/++ table, evidence rules, traps
+  - `references/maturity-levels.md`: ML-TRL 0–9, research vs deployable, maturity summary
+  - `references/practical-steps.md`: BMJ Tables 3–6: operations and examples by phase
+  - `references/imaging-methods.md`: imaging-specific methods (Kondylakis et al., JBHI 2026), EU AI Act crosswalk
+  - `references/output-templates.md`: appraisal, audit, self-assessment, plan, review, procurement, documentation
+  - `references/related-frameworks.md`: reporting guidelines, regulation, SynTRUST crosswalk
+  - `references/checking-sources.md`: evidence for released models and products
+  - `references/batch-work.md`: systematic reviews and portfolios
+  - `references/companion-tools.md`: SynTRUST and FRD
+- **syntrust-assessment**
+  - `SKILL.md`: the skill's instructions
+  - `references/measures.md`: 26 measures, definitions, judging rules
+  - `references/calibration-examples.md`: the authors' ratings of 16 studies
+  - `references/synthetic-data-evaluation.md`: fidelity, diversity, condition adherence, utility, privacy, fairness
+  - `references/applications.md`: scope, users, adaptation beyond imaging
+  - `references/output-templates.md`: appraisal, design plan, audit, meta-analysis, review, self-check
+  - `references/checking-sources.md`: availability checks and releases
+  - `references/batch-work.md`: meta-analyses
+  - `references/companion-tools.md`: FUTURE-AI and FRD
 
 The plugin contains only instructions (Markdown) and a manifest (JSON). It has no server, runs no code of its own and collects no data. Claude reads the documents you give it, or public pages you point it to, with its usual tools. You do not need to share patient data for any of these tasks.
 

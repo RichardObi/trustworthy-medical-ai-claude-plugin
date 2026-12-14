@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.7
+
+Formatting for the directory's update check, which does not accept text changes to a published plugin that contains code blocks. 1.0.6 was refused for that reason; 1.0.7 carries its changes. The content is unchanged.
+
+- **No code blocks:** the output templates and the maturity summary are shown as quoted blocks, with a note to reproduce them without the quote markers; the description page lists the plugin's files as a list.
+- **Manifest:** version 1.0.7.
+
 ## 1.0.6
 
 First update after publication, from a test run on new papers and a released model.
