@@ -23,7 +23,7 @@ The authors present SynTRUST both as a **way to evaluate studies** and as a **gu
 
 ## Step 1. Identify the job
 
-| Mode | Typical request | Template (output-templates.md) |
+| Mode | Typical request | Template in `output-templates.md` |
 |---|---|---|
 | A. Appraise a study | "Rate this GAN/diffusion/translation paper with SynTRUST", "how trustworthy is this synthetic data study?" | 1 |
 | B. Design an evaluation | "Plan the evaluation of my synthesis study", "what experiments do reviewers expect?" | 2 |
@@ -74,7 +74,7 @@ Go in order Th1–Th8, R1–R4, U1–U4, S1–S5, Te1–Te5, using `measures.md`
 ## Step 5. Deliver
 
 - Use the matching template in `output-templates.md`; keep the full 26-row table for assessments.
-- A single appraisal can go in the reply. Longer or shareable outputs (full reports, evaluation plans) go into a document or artifact when the environment offers one. Batch ratings go into a table or spreadsheet with one row per study.
+- A single appraisal can go in the reply. Longer or shareable outputs (full reports, evaluation plans) go into a document when the environment offers one. Batch ratings go into a table with one row per study.
 - Cite the framework at the end: Osuala R, et al. Data synthesis and adversarial networks: A review and meta-analysis in cancer imaging. *Medical Image Analysis* 2023;84:102704.
 - Add the caveats: reporting is not practice; tier counts are not an official score; adapted readings are labelled as adaptations.
 
@@ -82,7 +82,7 @@ Go in order Th1–Th8, R1–R4, U1–U4, S1–S5, Te1–Te5, using `measures.md`
 
 - Fix the codebook first (status definitions, Te1 reading per study type, adapted readings if any). Calibrate on two or three of the 16 rated studies before rating new ones.
 - Rate one study at a time with the same steps and keep evidence per measure.
-- For dozens of studies, if a tool for reading many documents in parallel is available, use it with this skill's measure definitions and calibration notes pasted into its instructions. Otherwise process in batches and save as you go.
+- For dozens of studies, if a tool for reading many documents at once is available, use it and include this skill's measure definitions and calibration notes in its instructions. Otherwise process in batches and save as you go.
 - Report per-measure frequencies (denominator excludes Not applicable) and the paper-comparable binary for the 14 essential and desirable measures, so results can be compared with the original meta-analysis. Suggest double rating a sample with Cohen's kappa.
 
 ## When the user is not available to answer
@@ -93,7 +93,7 @@ Assume the full 26-measure appraisal for a single study, or the 14-measure paper
 
 - Presenting the skill's judging rules, adapted readings or the six data dimensions as part of the original 26-measure table. Keep the official definitions and IDs intact, and label additions.
 - Inventing evidence, numbers or quotes. Quote briefly and only what the source says.
-- Calling a study "SynTRUST certified" or giving it a pass/fail grade. Report what is met.
+- Calling a study "SynTRUST certified" or giving it a pass or fail grade. Report what is met.
 - Treating generic quality scores (FID, realism ratings) as proof of usefulness when no clinical task was tested (U1), reporting quality without relating it to usefulness as U2 Met, or treating "synthetic" as proof of privacy (Te5).
 
 ## Companion tools

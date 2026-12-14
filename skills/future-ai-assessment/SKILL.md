@@ -28,7 +28,7 @@ This skill turns the guideline into evidence-based assessments, plans and docume
 
 Pick the mode from the request; if it is ambiguous and the user is present, ask one short question.
 
-| Mode | Typical request | Template (output-templates.md) |
+| Mode | Typical request | Template in `output-templates.md` |
 |---|---|---|
 | A. Appraise a publication | "Assess this paper / preprint / thesis chapter / technical report against FUTURE-AI" | 1 |
 | B. Audit a released model or product | "Is this model on Hugging Face / this vendor tool / this FDA-cleared product trustworthy?" | 2 |
@@ -44,7 +44,7 @@ Several modes combine naturally: an appraisal (A) often ends with an action plan
 
 ## Step 2. Gather the evidence properly
 
-- **Read the whole source**, not just the abstract: methods, results, discussion and limitations, data and code availability, ethics, funding and conflicts, supplementary material and appendices. Many items (eg, G1, G6, T1) are only visible in back matter or supplements. For a long PDF, use whatever PDF tools are available to search it fully.
+- **Read the whole source**, not just the abstract: methods, results, discussion and limitations, data and code availability, ethics, funding and conflicts, supplementary material and appendices. Many items (eg, G1, G6, T1) are only visible in back matter or supplements. For a long document, search all of it with whatever document-reading tools are available.
 - **For a released model**, read the model card or repository documentation, licence, intended-use statement, training and evaluation data descriptions, release notes, reported issues on known failures, and any associated paper or regulatory summary (eg, FDA 510(k) or De Novo summary, instructions for use). If the user points only to the model's page, read it and follow its references to the paper and documentation.
 - **For the user's own project**, ask rather than assume; request the documents that exist (protocol, data management plan, risk file, evaluation plan).
 - **Record where each piece of evidence came from** (section, page, table, or source page), as you go.
@@ -96,7 +96,7 @@ Judgment rules that keep the assessment honest:
 ## Step 6. Deliver
 
 - Use the matching template in `output-templates.md`. Keep the full 30-row table: partial tables hide gaps.
-- A one-paper appraisal can be answered in the reply. When the output is long or will be kept or shared (a full assessment, a plan, documentation drafts), and the environment offers a document or artifact output, use that. For batch reviews (mode E), produce a table or spreadsheet with one row per study.
+- A one-paper appraisal can be answered in the reply. When the output is long or will be kept or shared (a full assessment, a plan, documentation drafts), and the environment offers a document output, use that. For batch reviews (mode E), produce a table with one row per study.
 - End assessments with the framework citation: Lekadir K, et al. FUTURE-AI: international consensus guideline for trustworthy and deployable artificial intelligence in healthcare. *BMJ* 2025;388:e081554.
 - Include the caveats: reporting is not practice; this is not certification or regulatory advice; the maturity estimate and counts are heuristics.
 
@@ -104,7 +104,7 @@ Judgment rules that keep the assessment honest:
 
 - Fix the codebook (status definitions, ML-TRL rules, any principle-level rule) before the first paper, and do not change it mid-way. If it must change, re-code earlier papers.
 - Process papers one at a time with the same steps and keep per-item evidence, so another reviewer can audit each code.
-- For many papers (dozens or more), if a tool for reading many documents in parallel is available, use it with this skill's codebook pasted into the instructions. Otherwise work in batches and save results as you go.
+- For many papers (dozens or more), if a tool for reading many documents at once is available, use it and include this skill's codebook in its instructions. Otherwise work in batches and save results as you go.
 - Report per-recommendation and per-principle frequencies with denominators excluding "Not applicable", and suggest double coding of a sample with agreement statistics.
 
 ## When the user is not available to answer
@@ -113,7 +113,7 @@ Take the most reasonable reading (eg, appraise a paper with the Research column 
 
 ## Things to avoid
 
-- Calling a tool "FUTURE-AI compliant", "certified" or giving it a pass/fail grade. Say which recommendations the evidence shows are addressed.
+- Calling a tool "FUTURE-AI compliant", "certified" or giving it a pass or fail grade. Say which recommendations the evidence shows are addressed.
 - Inventing evidence, page numbers or quotes. Quote briefly and only what is in the source.
 - Treating the examples in the guideline as mandatory methods.
 - Giving legal or regulatory conclusions. G5 is about identifying and planning for regulations; point to experts for conformity decisions.

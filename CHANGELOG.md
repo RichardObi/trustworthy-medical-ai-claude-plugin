@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.3
+
+Wording changes for the directory's policy check, which flagged only the two skill files in 1.0.2. The assessment content is unchanged.
+
+- **Skill files:** output suggestions now name a document or a table; the batch-review advice says to include the codebook or measure definitions in a reading tool's instructions; "pass or fail" written out; long source documents described without naming a file format; the template column names its file in code formatting.
+- **Manifest:** version 1.0.3.
+
 ## 1.0.2
 
 Wording changes for the directory's policy check. The assessment content is unchanged.
