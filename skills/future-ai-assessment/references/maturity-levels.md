@@ -62,10 +62,10 @@ Not every gap is equally serious at every stage:
 
 Report maturity in this form (without the quote markers); it is the skill's own summary, not an official FUTURE-AI score:
 
-> Estimated maturity: ML-TRL <n or range> — <one-line justification>
+> Estimated maturity: ML-TRL [n or range] — [one-line justification]
 > FUTURE-AI column applied: Research | Deployable
-> Highly recommended items addressed: <a>/<13 or 26> (partially: <p>)
-> All recommendations addressed: <b>/<applicable n> (not applicable: <k>; not expected yet: <m>)
-> Readiness blockers for the next level: <the few items that would move the tool up>
+> Highly recommended items addressed: [a]/[13 or 26] (partially: [p])
+> All recommendations addressed: [b]/[applicable n] (not applicable: [k]; not expected yet: [m])
+> Readiness blockers for the next level: [the few items that would move the tool up]
 
 FUTURE-AI defines no numeric score, readiness index or pass mark, and an assessment with this skill confers no certification. Never call a tool "FUTURE-AI compliant" or "FUTURE-AI certified". Say instead which recommendations the evidence shows are addressed.

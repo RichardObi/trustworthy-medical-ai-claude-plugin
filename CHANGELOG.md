@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.9
+
+1.0.8 was still refused for a new web address. Once the templates were no longer code blocks, their placeholders in angle brackets (such as a single-letter one that reads as a link tag) became ordinary text. Placeholders are now written in square brackets. Carries all changes of 1.0.6 to 1.0.8.
+
+- **Manifest:** version 1.0.9.
+
 ## 1.0.8
 
 1.0.7 was refused because an update may not add web addresses that the live version does not have. The description page no longer links to the directory listings; 1.0.8 otherwise carries all changes of 1.0.6 and 1.0.7.

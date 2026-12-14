@@ -15,16 +15,16 @@ Each template below is shown as a quoted block (lines starting with ">"). Reprod
 
 ## 1. Appraisal of a study
 
-> # SynTRUST appraisal: <short title> (<first author> <year>)
+> # SynTRUST appraisal: [short title] ([first author] [year])
 >
-> Source assessed: <citation; version; sections, supplements, code and data links checked>
-> Study type: <generative model | synthetic data | adversarial training | metric | other> — <task, modality, anatomy>
-> Scope note: <in original scope | adapted to <data type> (adapted readings per applications.md)>
-> Assessed by: Claude using the syntrust-assessment skill, <date>. Evidence-based reading of the source only.
+> Source assessed: [citation; version; sections, supplements, code and data links checked]
+> Study type: [generative model | synthetic data | adversarial training | metric | other] — [task, modality, anatomy]
+> Scope note: [in original scope | adapted to DATA TYPE (adapted readings per applications.md)]
+> Assessed by: Claude using the syntrust-assessment skill, [date]. Evidence-based reading of the source only.
 >
 > ## Summary
-> Essential: <a>/6 met · Desirable: <b>/8 met · Recommended: <c>/12 met   (partially met: <p>; not applicable: <n>)
-> <3–5 sentences: how far the claims can be trusted, the strongest evidence, the most consequential gaps>
+> Essential: [a]/6 met · Desirable: [b]/8 met · Recommended: [c]/12 met   (partially met: [p]; not applicable: [n])
+> [3–5 sentences: how far the claims can be trusted, the strongest evidence, the most consequential gaps]
 >
 > ## Measures
 > | ID | Measure | Rating | Status | Evidence (location: short quote or paraphrase) | What would close the gap |
@@ -33,10 +33,10 @@ Each template below is shown as a quoted block (lines starting with ">"). Reprod
 > ... all 26 rows in order Th1–Th8, R1–R4, U1–U4, S1–S5, Te1–Te5 (every measure appears, including Te1, even when its reading is interpretive) ...
 >
 > ## Trustworthy synthetic data profile (if the study produces synthetic data)
-> Fidelity · Diversity · Condition adherence · Utility · Privacy · Fairness: <evidenced | partly | not evidenced>, one line each
+> Fidelity · Diversity · Condition adherence · Utility · Privacy · Fairness: [evidenced | partly | not evidenced], one line each
 >
 > ## Implications for the claims
-> <Which conclusions are well supported, which are fragile and why (eg, single split, no quality–utility link)>
+> [Which conclusions are well supported, which are fragile and why (eg, single split, no quality–utility link)]
 >
 > ## Caveats
 > - A paper shows what was reported; "Not reported" is not proof of "not done".
@@ -46,8 +46,8 @@ Each template below is shown as a quoted block (lines starting with ">"). Reprod
 
 ## 2. Evaluation design for a planned study
 
-> # SynTRUST-aligned evaluation plan: <study>
-> Goal of synthesis: <augmentation | translation | privacy-preserving sharing | ...>; downstream task(s): <...>
+> # SynTRUST-aligned evaluation plan: [study]
+> Goal of synthesis: [augmentation | translation | privacy-preserving sharing | ...]; downstream task(s): [...]
 >
 > | ID | Measure | Rating | Planned design | Data / metric / tool | Feasible now? | Notes |
 > |---|---|---|---|---|---|---|
@@ -63,9 +63,9 @@ Each template below is shown as a quoted block (lines starting with ">"). Reprod
 
 ## 3. Audit of a released generative model or synthetic dataset
 
-> Artefact: <model zoo entry | repository | Hugging Face card | synthetic dataset>, <where it is published>, <version>, <date accessed>
-> Licence (code / weights / synthetic data) and training-data terms: <...>
-> Linked publication(s): <...>
+> Artefact: [model zoo entry | repository | Hugging Face card | synthetic dataset], [where it is published], [version], [date accessed]
+> Licence (code / weights / synthetic data) and training-data terms: [...]
+> Linked publication(s): [...]
 
 Then the 26-row table, marking what the release itself enables or documents. R1–R4 and Te1, Te5 are central. Te5 matters more for public synthetic datasets: note whether memorisation was tested. List questions for the maintainers about anything you cannot verify.
 
@@ -75,7 +75,7 @@ One row per study; fix the codebook first and calibrate on two or three studies 
 
 > study_id, citation, doi, year, study_type, modality, anatomy, task, generator_family,
 > Th1, Th2, R1, U1, S1, Te1, Th3, Th4, Th5, R2, R3, U2, S2, Te2, Th6, Th7, Th8, R4, U3, U4, S3, S4, S5, Te3, Te4, Te5,
-> evidence_<ID> (one per measure, short quote and location),
+> evidence_[ID] (one per measure, short quote and location),
 > n_essential_met, n_desirable_met, n_recommended_met, n_not_applicable, notes, rater, date
 
 Codes: `M` met, `P` partially met, `N` not met, `NR` not reported, `NA` not applicable. Report per-measure frequencies (denominator excludes NA) and the paper-comparable binary for the 14 essential and desirable measures, so results can be compared with the original meta-analysis (Th3 8/16, Th5 9/16, R2 7/16, R3 11/16, U2 11/16, S2 7/16, Te2 15/16 negative). Recommend double rating of a sample with Cohen's kappa.
