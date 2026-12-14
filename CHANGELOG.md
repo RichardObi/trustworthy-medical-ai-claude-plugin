@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.8
+
+1.0.7 was refused because an update may not add web addresses that the live version does not have. The description page no longer links to the directory listings; 1.0.8 otherwise carries all changes of 1.0.6 and 1.0.7.
+
+- **Manifest:** version 1.0.8.
+
 ## 1.0.7
 
 Formatting for the directory's update check, which does not accept text changes to a published plugin that contains code blocks. 1.0.6 was refused for that reason; 1.0.7 carries its changes. The content is unchanged.
@@ -14,7 +20,7 @@ First update after publication, from a test run on new papers and a released mod
 - **Released versions:** when auditing a released model or synthetic dataset, both skills now check that the release is the version the paper evaluated, and say so when it is not. Results about a different version count as partial evidence only.
 - **Error bars:** SynTRUST Th3 now says that error bars of unstated meaning (runs, folds or test cases) are Partially met at most.
 - **Triggering:** the FUTURE-AI skill's general phrases ("trustworthy AI", "responsible AI", "deployment readiness") now apply to health and medical tools only.
-- **Listing:** a shorter description, so the directory shows it in full; the description page links to the listings of this plugin and of FRD.
+- **Listing:** a shorter description, so the directory shows it in full.
 - **Manifest:** version 1.0.6.
 
 ## 1.0.5

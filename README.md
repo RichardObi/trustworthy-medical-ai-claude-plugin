@@ -64,9 +64,9 @@ The plugin contains only instructions (Markdown) and a manifest (JSON). It has n
 
 ## Where to get it
 
-Find [**Trustworthy Medical AI: FUTURE-AI and SynTRUST**](https://claude.ai/customize/plugins/id/2a0dbadd-e474-4da1-8fcb-ae811426818f%40anthropic-plugin-directory?via=directory) in Claude's plugin directory.
+Find **Trustworthy Medical AI: FUTURE-AI and SynTRUST** in Claude's plugin directory.
 
-Works well with the [**FRD: Fréchet Radiomic Distance**](https://claude.ai/customize/plugins/id/66b6730e-15e6-44d9-8945-b74105540c95%40anthropic-plugin-directory?via=directory) plugin. FRD computes radiomics-based distances between real and synthetic or multi-site image sets, which supports several SynTRUST and FUTURE-AI items.
+Works well with the **FRD: Fréchet Radiomic Distance** plugin. FRD computes radiomics-based distances between real and synthetic or multi-site image sets, which supports several SynTRUST and FUTURE-AI items.
 
 ## Citation
 
