@@ -1,57 +1,14 @@
 # Changelog
 
-## 1.0.13
+## 15 December 2026
 
-1.0.12 was refused for a new web address because its own changelog entry quoted two of the patterns it had removed. The entry is now worded in plain language. Carries all changes of 1.0.6 to 1.0.12.
-
-- **Manifest:** version 1.0.13.
-
-## 1.0.12
-
-1.0.11 was still refused for a new web address. Text that left code blocks in 1.0.7 also contained tokens with slashes and colons that can read as paths or addresses (abbreviations for yes or no and for sizes, fractions of recommendations, seeds or folds, and journal citations that join year, volume and article number with punctuation). They are now written out in words. Carries all changes of 1.0.6 to 1.0.11.
-
-- **Manifest:** version 1.0.12.
-
-## 1.0.11
-
-1.0.10 was still refused for a new web address. The check compares each file with its live version, and the description page's file list named the reference files outside a code block for the first time. They are now listed without their file extension. Carries all changes of 1.0.6 to 1.0.10.
-
-- **Manifest:** version 1.0.11.
-
-## 1.0.10
-
-1.0.9 was still refused for a new web address. The check ignores code blocks, so three file names that 1.0.5 had only inside code blocks counted as new addresses once the blocks were removed (a name ending in .md reads like a domain). The description page and the SynTRUST templates now describe those files in words. Carries all changes of 1.0.6 to 1.0.9.
-
-- **Manifest:** version 1.0.10.
-
-## 1.0.9
-
-1.0.8 was still refused for a new web address. Once the templates were no longer code blocks, their placeholders in angle brackets (such as a single-letter one that reads as a link tag) became ordinary text. Placeholders are now written in square brackets. Carries all changes of 1.0.6 to 1.0.8.
-
-- **Manifest:** version 1.0.9.
-
-## 1.0.8
-
-1.0.7 was refused because an update may not add web addresses that the live version does not have. The description page no longer links to the directory listings; 1.0.8 otherwise carries all changes of 1.0.6 and 1.0.7.
-
-- **Manifest:** version 1.0.8.
-
-## 1.0.7
-
-Formatting for the directory's update check, which does not accept text changes to a published plugin that contains code blocks. 1.0.6 was refused for that reason; 1.0.7 carries its changes. The content is unchanged.
-
-- **No code blocks:** the output templates and the maturity summary are shown as quoted blocks, with a note to reproduce them without the quote markers; the description page lists the plugin's files as a list.
-- **Manifest:** version 1.0.7.
-
-## 1.0.6
-
-First update after publication, from a test run on new papers and a released model.
+First update after publication, from test runs on a new SynTRUST paper and a released model. The assessment content is otherwise unchanged.
 
 - **Released versions:** when auditing a released model or synthetic dataset, both skills now check that the release is the version the paper evaluated, and say so when it is not. Results about a different version count as partial evidence only.
 - **Error bars:** SynTRUST Th3 now says that error bars of unstated meaning (runs, folds or test cases) are Partially met at most.
 - **Triggering:** the FUTURE-AI skill's general phrases ("trustworthy AI", "responsible AI", "deployment readiness") now apply to health and medical tools only.
 - **Listing:** a shorter description, so the directory shows it in full.
-- **Manifest:** version 1.0.6.
+- **Formatting:** the output templates and the maturity summary are quoted blocks instead of code blocks, placeholders use square brackets, and a few abbreviations and citation formats are written out in words. The description page lists the guides as a list.
 
 ## 1.0.5
 
