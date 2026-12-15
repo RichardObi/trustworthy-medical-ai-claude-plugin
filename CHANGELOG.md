@@ -1,8 +1,14 @@
 # Changelog
 
+## 1.0.13
+
+1.0.12 was refused for a new web address because its own changelog entry quoted two of the patterns it had removed. The entry is now worded in plain language. Carries all changes of 1.0.6 to 1.0.12.
+
+- **Manifest:** version 1.0.13.
+
 ## 1.0.12
 
-1.0.11 was still refused for a new web address. Text that left code blocks in 1.0.7 also contained tokens with slashes and colons that can read as paths or addresses (yes/no and size abbreviations, fractions such as "a of 13", seeds or folds, and journal citations in the form year;volume:article). They are now written out in words. Carries all changes of 1.0.6 to 1.0.11.
+1.0.11 was still refused for a new web address. Text that left code blocks in 1.0.7 also contained tokens with slashes and colons that can read as paths or addresses (abbreviations for yes or no and for sizes, fractions of recommendations, seeds or folds, and journal citations that join year, volume and article number with punctuation). They are now written out in words. Carries all changes of 1.0.6 to 1.0.11.
 
 - **Manifest:** version 1.0.12.
 
