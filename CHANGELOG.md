@@ -8,7 +8,7 @@ First update after publication, from test runs on a new SynTRUST paper and a rel
 - **Error bars:** SynTRUST Th3 now says that error bars of unstated meaning (runs, folds or test cases) are Partially met at most.
 - **Triggering:** the FUTURE-AI skill's general phrases ("trustworthy AI", "responsible AI", "deployment readiness") now apply to health and medical tools only.
 - **Listing:** a shorter description, so the directory shows it in full.
-- **Formatting:** the output templates and the maturity summary are quoted blocks instead of code blocks, placeholders use square brackets, and a few abbreviations and citation formats are written out in words. The description page lists the guides as a list.
+- **Formatting:** the output templates and the maturity summary are quoted blocks instead of code blocks, placeholders use curly braces, and a few abbreviations and citation formats are written out in words. The description page lists the guides as a list.
 
 ## 1.0.5
 
