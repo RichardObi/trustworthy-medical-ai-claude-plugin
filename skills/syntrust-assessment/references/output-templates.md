@@ -23,7 +23,7 @@ Each template below is shown as a quoted block (lines starting with ">"). Reprod
 > Assessed by: Claude using the syntrust-assessment skill, [date]. Evidence-based reading of the source only.
 >
 > ## Summary
-> Essential: [a]/6 met · Desirable: [b]/8 met · Recommended: [c]/12 met   (partially met: [p]; not applicable: [n])
+> Essential: [a] of 6 met · Desirable: [b] of 8 met · Recommended: [c] of 12 met   (partially met: [p]; not applicable: [n])
 > [3–5 sentences: how far the claims can be trusted, the strongest evidence, the most consequential gaps]
 >
 > ## Measures
@@ -42,14 +42,14 @@ Each template below is shown as a quoted block (lines starting with ">"). Reprod
 > - A paper shows what was reported; "Not reported" is not proof of "not done".
 > - Counts per rating tier are a summary, not an official SynTRUST score.
 >
-> Framework: Osuala R, et al. Data synthesis and adversarial networks: A review and meta-analysis in cancer imaging. Medical Image Analysis 2023;84:102704 (SynTRUST).
+> Framework: Osuala R, et al. Data synthesis and adversarial networks: A review and meta-analysis in cancer imaging. Medical Image Analysis 2023, volume 84, article 102704 (SynTRUST).
 
 ## 2. Evaluation design for a planned study
 
 > # SynTRUST-aligned evaluation plan: [study]
 > Goal of synthesis: [augmentation | translation | privacy-preserving sharing | ...]; downstream task(s): [...]
 >
-> | ID | Measure | Rating | Planned design | Data / metric / tool | Feasible now? | Notes |
+> | ID | Measure | Rating | Planned design | Data, metric or tool | Feasible now? | Notes |
 > |---|---|---|---|---|---|---|
 > ... all 26, essential first ...
 >
@@ -57,14 +57,14 @@ Each template below is shown as a quoted block (lines starting with ">"). Reprod
 > Anticipated reviewer objections and controls: eg, identity or input-copy baseline and an autoencoder reconstruction ceiling for translation; checks that the chosen metrics respond to known degradations; negative controls (normal or benign cases, other datasets); a reader-study arm with real images, synthetic images and inputs only.
 > Data splits: patient-level; test-set construction strategy (Th5); external or per-centre sets (S3); size the locked test set with a power or precision calculation for the main comparison (Th1's 30 patients is a floor, not a target)
 > Metrics: fidelity, diversity, condition adherence, utility, privacy, fairness (see the synthetic data evaluation reference)
-> Statistics: seeds/folds (Th3), tests or CIs (Th6)
+> Statistics: seeds or folds (Th3), tests or CIs (Th6)
 > Releases: data, code, weights (R2–R4), with licences
 > Risks and fallbacks: what to do if a measure cannot be met, and how to report it
 
 ## 3. Audit of a released generative model or synthetic dataset
 
 > Artefact: [model zoo entry | repository | Hugging Face card | synthetic dataset], [where it is published], [version], [date accessed]
-> Licence (code / weights / synthetic data) and training-data terms: [...]
+> Licence (code, weights, synthetic data) and training-data terms: [...]
 > Linked publication(s): [...]
 
 Then the 26-row table, marking what the release itself enables or documents. R1–R4 and Te1, Te5 are central. Te5 matters more for public synthetic datasets: note whether memorisation was tested. List questions for the maintainers about anything you cannot verify.

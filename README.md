@@ -36,11 +36,11 @@ Two skills that let Claude assess, plan and document medical AI work against two
 
 ## What's in the plugin
 
-Each skill sits in its own folder under `skills/`, with its main instructions and a `references` folder of guides (named below without their file extension):
+Each skill sits in its own folder, with its main instructions and a `references` folder of guides (named below without their file extension):
 
 - **future-ai-assessment**
   - the skill's main instructions
-  - `recommendations`: 30 recommendations, +/++ table, evidence rules, traps
+  - `recommendations`: 30 recommendations, table of + and ++ ratings, evidence rules, traps
   - `maturity-levels`: ML-TRL 0–9, research vs deployable, maturity summary
   - `practical-steps`: BMJ Tables 3–6: operations and examples by phase
   - `imaging-methods`: imaging-specific methods (Kondylakis et al., JBHI 2026), EU AI Act crosswalk

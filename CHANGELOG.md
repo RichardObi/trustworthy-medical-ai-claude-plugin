@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.12
+
+1.0.11 was still refused for a new web address. Text that left code blocks in 1.0.7 also contained tokens with slashes and colons that can read as paths or addresses (yes/no and size abbreviations, fractions such as "a of 13", seeds or folds, and journal citations in the form year;volume:article). They are now written out in words. Carries all changes of 1.0.6 to 1.0.11.
+
+- **Manifest:** version 1.0.12.
+
 ## 1.0.11
 
 1.0.10 was still refused for a new web address. The check compares each file with its live version, and the description page's file list named the reference files outside a code block for the first time. They are now listed without their file extension. Carries all changes of 1.0.6 to 1.0.10.

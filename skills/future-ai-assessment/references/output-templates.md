@@ -26,10 +26,10 @@ Each template below is shown as a quoted block (lines starting with ">"). Reprod
 >
 > ## Summary
 > [3–5 sentences: overall picture by principle, the most important strengths, the priority gaps]
-> Highly recommended items addressed: [a]/[13|26] (partially [p]); all items addressed: [b]/[n applicable]
+> Highly recommended items addressed: [a] of [13 or 26] (partially [p]); all items addressed: [b] of [n applicable]
 >
 > ## By principle
-> | ID | Recommendation | Expected (+/++) | Status | Evidence (location: short quote or paraphrase) | Note / what would close the gap |
+> | ID | Recommendation | Expected (+ or ++) | Status | Evidence (location: short quote or paraphrase) | Note / what would close the gap |
 > |---|---|---|---|---|---|
 > | F1 | Define any potential sources of bias from an early stage | ++ | ... | ... | ... |
 > ... all 30 rows, grouped by principle ...
@@ -44,7 +44,7 @@ Each template below is shown as a quoted block (lines starting with ">"). Reprod
 > - A publication shows what was reported, not everything that was done; "Not reported" is not proof of "not done".
 > - This is not a certification, regulatory assessment or official FUTURE-AI score.
 >
-> Framework: Lekadir et al., BMJ 2025;388:e081554 (FUTURE-AI).
+> Framework: Lekadir et al., BMJ 2025, volume 388, article e081554 (FUTURE-AI).
 
 ## 2. Audit of a released model, product or vendor tool
 
@@ -53,7 +53,7 @@ Same table as above, plus a release-specific header:
 > Artefact audited: [model card / repository / Hugging Face page / instructions for use / regulatory summary / vendor documentation], [location or file], [version or commit], [date accessed]
 > Licence and access: [licence for code and weights; access conditions]
 > Regulatory status (as stated by the source): [eg, CE class IIa under MDR; FDA 510(k) K…; research use only]
-> Documentation completeness (T2): information leaflet [y/n], technical documentation or model card [y/n], publication following reporting guideline [y/n], risk management file [y/n or not public]
+> Documentation completeness (T2): information leaflet [yes or no], technical documentation or model card [yes or no], publication following reporting guideline [yes or no], risk management file [yes, no or not public]
 
 Emphasise T2, Un1, Us1, F3, Un3, R3, T3–T6 and G5 for releases. State plainly what cannot be verified from public material (eg, internal risk files) and suggest questions to ask the provider.
 
@@ -65,7 +65,7 @@ Run it as a short structured interview, one phase at a time, then report:
 > Stage: ML-TRL [n] ([stated by user | estimated]) — column: Research | Deployable
 > Date and respondents: [who answered]
 >
-> | ID | Recommendation | Expected | Current status | What exists now | Next action | Owner | Effort (S/M/L) |
+> | ID | Recommendation | Expected | Current status | What exists now | Next action | Owner | Effort (small, medium or large) |
 > |---|---|---|---|---|---|---|---|
 >
 > ## Action plan
